@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+*.pkl
+*.jar
+*.class
+*.exe
+*.dll
+*.jmod
+*.zip
+chatbot/tools/
+.vscode/

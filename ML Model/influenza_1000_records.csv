@@ -1,0 +1,1001 @@
+Date/week,Hospital ID,Hospital Name,City,District,Disease,Suspected cases,Confirmed cases,Hospital admissions,Discharged,Deaths
+2025-W37,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,139,72,16,12,0
+2026-W29,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,113,59,19,17,0
+2026-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,121,65,27,25,0
+2026-W23,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,102,58,10,7,0
+2026-W08,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,148,55,10,9,0
+2025-W42,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,123,66,27,25,0
+2025-W33,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,129,67,14,13,0
+2025-W47,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,59,20,5,4,0
+2026-W08,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,117,65,22,21,0
+2025-W30,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,151,56,23,23,0
+2026-W27,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,79,27,10,8,0
+2025-W34,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,110,64,27,25,0
+2025-W13,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,160,87,21,16,1
+2026-W27,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,95,54,22,21,0
+2025-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,117,60,15,15,0
+2026-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,52,27,11,7,0
+2026-W15,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,95,44,11,10,0
+2026-W08,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,122,71,25,24,0
+2025-W20,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,79,36,16,15,0
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,160,55,19,18,0
+2025-W51,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,69,36,6,4,0
+2026-W28,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,75,51,11,10,0
+2025-W06,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,114,70,26,22,0
+2026-W17,H008,J J Hospital,Mumbai,Mumbai City,Influenza,151,75,16,13,0
+2025-W06,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,48,29,2,2,0
+2026-W28,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,71,36,18,17,0
+2025-W44,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,131,59,23,22,1
+2026-W23,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,40,25,7,5,0
+2025-W31,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,69,30,5,2,0
+2025-W50,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,134,51,6,5,0
+2025-W30,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,113,63,18,14,1
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,54,35,18,17,0
+2025-W27,H008,J J Hospital,Mumbai,Mumbai City,Influenza,157,109,34,30,0
+2025-W16,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,145,92,26,23,0
+2025-W05,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,135,89,18,14,1
+2026-W11,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,105,69,28,26,1
+2026-W18,H008,J J Hospital,Mumbai,Mumbai City,Influenza,130,66,30,26,0
+2026-W25,H008,J J Hospital,Mumbai,Mumbai City,Influenza,69,44,13,13,0
+2026-W23,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,62,40,13,11,0
+2025-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,145,57,12,11,0
+2025-W16,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,106,66,11,9,0
+2026-W05,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,61,31,5,4,0
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,44,23,7,5,0
+2025-W01,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,70,45,17,15,1
+2025-W45,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,109,69,17,14,0
+2025-W02,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,140,90,36,35,0
+2025-W37,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,70,33,13,10,0
+2026-W14,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,90,43,14,11,0
+2025-W35,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,60,34,10,7,1
+2025-W35,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,123,86,34,34,0
+2026-W09,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,133,77,34,33,1
+2026-W29,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,112,70,26,24,0
+2026-W04,H008,J J Hospital,Mumbai,Mumbai City,Influenza,67,34,13,12,0
+2025-W13,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,116,63,18,18,0
+2026-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,136,63,20,19,0
+2025-W43,H008,J J Hospital,Mumbai,Mumbai City,Influenza,75,34,9,5,0
+2025-W34,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,118,72,25,22,0
+2026-W14,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,76,48,8,6,0
+2025-W02,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,109,59,13,12,0
+2026-W10,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,69,31,10,10,0
+2025-W49,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,110,58,19,16,0
+2025-W35,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,96,60,12,11,0
+2025-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,50,31,6,6,0
+2026-W30,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,148,76,23,19,0
+2026-W26,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,56,36,9,6,0
+2025-W16,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,147,68,21,20,1
+2026-W27,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,158,80,14,12,0
+2025-W15,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,151,74,17,14,0
+2025-W51,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,76,49,16,13,0
+2025-W43,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,114,68,21,17,0
+2025-W41,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,101,64,16,12,0
+2025-W29,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,67,36,7,3,0
+2025-W29,H008,J J Hospital,Mumbai,Mumbai City,Influenza,31,17,5,3,0
+2025-W06,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,74,26,1,1,0
+2025-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,35,19,3,3,0
+2025-W24,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,73,36,19,19,0
+2025-W11,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,99,37,14,13,0
+2025-W27,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,57,32,9,9,0
+2025-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,106,72,32,30,0
+2026-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,82,56,10,7,1
+2026-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,90,54,23,22,1
+2025-W48,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,78,38,13,9,0
+2026-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,78,37,16,16,0
+2025-W21,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,89,50,9,6,0
+2025-W30,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,59,21,8,7,0
+2025-W14,H008,J J Hospital,Mumbai,Mumbai City,Influenza,60,35,7,5,0
+2025-W26,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,69,28,12,11,1
+2025-W10,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,57,30,10,7,0
+2025-W43,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,76,44,14,10,0
+2026-W08,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,34,18,10,10,0
+2025-W24,H008,J J Hospital,Mumbai,Mumbai City,Influenza,67,29,12,10,0
+2025-W40,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,76,51,9,5,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,52,23,7,7,0
+2026-W07,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,72,44,17,13,0
+2025-W14,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,149,61,16,15,0
+2025-W08,H008,J J Hospital,Mumbai,Mumbai City,Influenza,123,77,21,19,0
+2025-W10,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,103,51,6,2,0
+2026-W20,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,83,53,20,18,0
+2026-W29,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,147,50,11,9,0
+2026-W06,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,71,39,16,15,0
+2025-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,88,54,21,16,1
+2026-W03,H008,J J Hospital,Mumbai,Mumbai City,Influenza,54,28,7,4,0
+2025-W28,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,55,38,11,7,0
+2025-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,58,29,4,1,0
+2026-W21,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,158,75,25,22,0
+2026-W10,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,116,64,14,13,0
+2025-W40,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,124,49,14,13,0
+2025-W14,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,67,26,6,3,0
+2025-W44,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,100,64,16,13,0
+2025-W35,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,42,29,7,6,0
+2026-W13,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,106,49,23,19,0
+2025-W09,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,130,72,17,14,1
+2026-W26,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,119,69,22,18,0
+2025-W02,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,157,102,38,37,0
+2026-W20,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,151,65,26,22,0
+2026-W08,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,81,46,17,16,0
+2026-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,147,86,17,15,0
+2025-W44,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,69,32,7,6,0
+2025-W45,H008,J J Hospital,Mumbai,Mumbai City,Influenza,89,54,21,18,0
+2025-W04,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,65,33,10,9,0
+2025-W50,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,118,83,17,14,1
+2025-W34,H008,J J Hospital,Mumbai,Mumbai City,Influenza,69,37,6,5,0
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,42,23,5,4,0
+2026-W04,H008,J J Hospital,Mumbai,Mumbai City,Influenza,133,73,20,16,0
+2025-W17,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,59,21,1,1,0
+2026-W12,H008,J J Hospital,Mumbai,Mumbai City,Influenza,153,84,26,22,0
+2025-W31,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,128,56,13,11,0
+2026-W23,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,71,41,16,12,0
+2026-W23,H008,J J Hospital,Mumbai,Mumbai City,Influenza,158,63,13,12,0
+2026-W18,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,40,25,7,6,0
+2025-W35,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,51,23,5,4,0
+2025-W04,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,47,23,9,7,0
+2025-W15,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,32,25,4,1,0
+2025-W34,H008,J J Hospital,Mumbai,Mumbai City,Influenza,133,68,14,13,0
+2025-W02,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,76,23,8,6,0
+2025-W36,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,108,57,7,7,0
+2025-W18,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,107,73,33,28,1
+2025-W03,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,112,73,13,10,0
+2025-W44,H008,J J Hospital,Mumbai,Mumbai City,Influenza,80,31,5,3,0
+2025-W48,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,62,26,11,10,0
+2025-W52,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,145,74,25,23,0
+2025-W25,H008,J J Hospital,Mumbai,Mumbai City,Influenza,144,54,17,16,0
+2025-W49,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,143,95,36,34,0
+2025-W02,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,114,63,11,10,0
+2025-W02,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,40,13,3,1,0
+2026-W22,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,71,38,13,12,0
+2025-W38,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,57,25,5,4,0
+2025-W36,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,107,60,27,24,0
+2025-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,98,62,12,10,0
+2026-W31,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,68,35,12,11,0
+2026-W15,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,91,54,16,15,0
+2025-W29,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,125,83,14,11,0
+2026-W27,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,86,33,10,7,0
+2026-W25,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,115,64,28,24,0
+2025-W34,H008,J J Hospital,Mumbai,Mumbai City,Influenza,68,41,10,6,0
+2025-W05,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,156,83,17,17,0
+2025-W22,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,44,16,2,0,0
+2025-W14,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,44,20,3,2,1
+2025-W09,H008,J J Hospital,Mumbai,Mumbai City,Influenza,65,33,13,10,0
+2025-W15,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,80,55,9,9,0
+2026-W27,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,96,49,22,19,0
+2025-W44,H008,J J Hospital,Mumbai,Mumbai City,Influenza,86,45,19,16,0
+2025-W21,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,136,81,25,22,1
+2025-W42,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,35,18,6,4,1
+2025-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,142,60,11,11,0
+2025-W16,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,49,27,8,7,0
+2025-W36,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,116,55,15,11,0
+2026-W27,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,44,24,6,4,0
+2025-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,154,61,20,18,0
+2026-W03,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,151,84,28,25,0
+2026-W23,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,34,21,6,4,0
+2025-W28,H008,J J Hospital,Mumbai,Mumbai City,Influenza,45,33,7,6,0
+2025-W03,H008,J J Hospital,Mumbai,Mumbai City,Influenza,46,23,7,5,0
+2025-W29,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,140,70,26,22,0
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,157,71,14,10,0
+2025-W43,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,146,71,22,17,1
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,98,36,11,8,0
+2026-W02,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,59,33,13,9,0
+2025-W35,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,36,20,8,7,0
+2025-W39,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,111,38,17,16,0
+2026-W25,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,93,42,13,10,0
+2026-W12,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,118,82,13,12,0
+2025-W18,H008,J J Hospital,Mumbai,Mumbai City,Influenza,64,32,13,9,0
+2025-W34,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,88,34,14,13,0
+2025-W08,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,88,50,21,19,0
+2025-W51,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,158,64,21,18,0
+2026-W20,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,108,67,10,8,0
+2025-W33,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,146,59,8,5,0
+2025-W14,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,75,51,14,12,0
+2026-W01,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,30,16,3,3,0
+2025-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,160,73,32,29,1
+2025-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,66,40,16,16,0
+2025-W17,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,138,63,25,24,0
+2025-W46,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,88,46,10,6,0
+2025-W41,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,142,87,43,40,1
+2025-W05,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,63,45,19,15,0
+2025-W29,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,103,58,25,22,0
+2026-W25,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,145,77,16,12,0
+2025-W10,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,109,73,14,13,0
+2026-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,100,60,17,14,0
+2025-W52,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,113,58,16,13,0
+2025-W33,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,107,55,20,20,0
+2025-W39,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,52,21,6,3,0
+2025-W37,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,142,70,30,28,0
+2025-W15,H008,J J Hospital,Mumbai,Mumbai City,Influenza,78,32,9,6,0
+2026-W03,H008,J J Hospital,Mumbai,Mumbai City,Influenza,55,24,7,6,0
+2026-W03,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,38,26,11,7,0
+2025-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,87,35,5,5,0
+2026-W31,H008,J J Hospital,Mumbai,Mumbai City,Influenza,68,25,7,6,0
+2025-W39,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,124,72,18,14,0
+2025-W22,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,101,53,13,9,0
+2026-W21,H008,J J Hospital,Mumbai,Mumbai City,Influenza,136,51,18,14,0
+2025-W06,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,128,54,15,15,0
+2025-W36,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,124,67,19,18,0
+2026-W28,H008,J J Hospital,Mumbai,Mumbai City,Influenza,104,64,27,25,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Influenza,140,72,17,13,0
+2026-W16,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,79,29,10,7,0
+2025-W41,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,74,29,11,7,0
+2025-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,43,18,3,1,0
+2025-W21,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,54,20,6,2,0
+2025-W26,H008,J J Hospital,Mumbai,Mumbai City,Influenza,49,21,6,3,0
+2026-W19,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,103,49,20,19,0
+2025-W17,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,43,21,6,2,0
+2026-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,55,35,10,7,0
+2025-W18,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,50,33,13,10,0
+2025-W49,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,94,46,14,12,1
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,138,52,18,17,0
+2026-W17,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,109,41,17,13,0
+2025-W23,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,91,41,16,13,0
+2025-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,129,90,35,34,0
+2025-W17,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,123,56,19,16,0
+2026-W18,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,152,68,24,24,0
+2025-W31,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,129,53,20,19,0
+2026-W19,H008,J J Hospital,Mumbai,Mumbai City,Influenza,51,21,8,7,0
+2025-W07,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,94,60,20,20,0
+2025-W15,H008,J J Hospital,Mumbai,Mumbai City,Influenza,128,89,36,32,1
+2026-W10,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,149,86,27,23,2
+2025-W23,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,58,30,9,8,1
+2025-W15,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,157,90,21,19,0
+2025-W33,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,62,47,14,14,0
+2025-W09,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,46,17,1,1,0
+2025-W13,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,154,78,31,28,0
+2026-W23,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,153,99,19,18,0
+2026-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,54,23,6,5,0
+2026-W29,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,36,21,6,5,0
+2026-W24,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,61,27,6,3,0
+2026-W30,H008,J J Hospital,Mumbai,Mumbai City,Influenza,77,31,12,9,0
+2026-W24,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,120,49,19,16,0
+2025-W49,H008,J J Hospital,Mumbai,Mumbai City,Influenza,82,50,12,9,0
+2026-W18,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,98,59,13,9,0
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,32,12,6,4,0
+2026-W13,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,119,63,27,24,1
+2025-W22,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,91,59,21,20,0
+2025-W14,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,67,35,16,13,0
+2026-W23,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,115,48,18,15,1
+2025-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,125,54,14,12,0
+2026-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,32,19,4,4,0
+2025-W46,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,104,48,11,11,0
+2025-W43,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,41,24,12,10,0
+2025-W23,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,41,23,11,11,0
+2025-W50,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,53,22,5,5,0
+2025-W06,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,80,33,8,5,0
+2025-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,47,22,8,8,0
+2026-W02,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,129,57,21,19,0
+2025-W21,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,132,61,28,27,0
+2026-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,39,18,5,4,0
+2025-W21,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,160,92,25,23,0
+2026-W21,H008,J J Hospital,Mumbai,Mumbai City,Influenza,57,20,3,1,0
+2025-W13,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,45,30,10,10,0
+2026-W07,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,106,53,17,15,0
+2026-W06,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,66,27,11,11,0
+2025-W06,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,51,27,8,7,0
+2025-W40,H008,J J Hospital,Mumbai,Mumbai City,Influenza,122,71,26,24,0
+2026-W04,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,102,54,16,16,0
+2026-W15,H008,J J Hospital,Mumbai,Mumbai City,Influenza,46,23,7,7,0
+2026-W02,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,118,60,28,28,0
+2025-W04,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,156,83,12,12,0
+2025-W21,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,62,36,8,3,1
+2025-W52,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,122,58,19,18,0
+2025-W21,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,124,72,24,22,0
+2025-W15,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,65,40,11,10,0
+2026-W15,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,149,104,18,15,1
+2025-W44,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,127,82,26,22,0
+2026-W15,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,52,23,4,1,0
+2026-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,116,46,17,15,0
+2025-W24,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,98,64,11,10,0
+2025-W11,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,126,55,17,16,0
+2025-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,104,48,16,16,0
+2026-W11,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,50,33,7,4,0
+2026-W18,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,126,71,22,22,0
+2025-W20,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,101,53,15,11,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,90,45,16,15,0
+2025-W19,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,136,54,11,11,0
+2025-W43,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,63,34,17,13,0
+2025-W33,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,39,17,7,4,0
+2025-W10,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,95,35,12,9,0
+2026-W04,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,49,31,7,6,0
+2025-W05,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,152,104,25,22,0
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,123,70,23,22,0
+2025-W22,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,109,38,12,8,0
+2025-W02,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,85,34,5,1,0
+2026-W24,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,141,83,18,16,0
+2025-W24,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,144,100,37,36,0
+2026-W03,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,33,21,6,3,0
+2025-W21,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,59,26,3,3,0
+2025-W45,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,108,40,15,14,0
+2025-W13,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,122,55,20,16,0
+2026-W27,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,55,32,15,11,0
+2026-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,94,65,23,23,0
+2025-W08,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,101,36,7,3,0
+2025-W37,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,32,15,6,4,0
+2025-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,111,39,15,13,0
+2025-W04,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,129,52,14,12,0
+2025-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,115,52,10,10,0
+2025-W26,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,38,25,4,4,0
+2026-W31,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,101,43,8,8,0
+2025-W21,H008,J J Hospital,Mumbai,Mumbai City,Influenza,102,52,24,23,0
+2025-W45,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,93,60,14,12,0
+2025-W10,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,81,41,12,7,1
+2025-W29,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,135,71,21,20,0
+2026-W18,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,139,91,16,16,0
+2025-W22,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,61,33,13,9,1
+2025-W09,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,63,23,6,4,0
+2025-W08,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,103,45,14,13,0
+2026-W29,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,80,28,11,8,0
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,60,41,14,12,0
+2025-W32,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,134,56,18,14,0
+2026-W06,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,139,61,12,12,0
+2025-W35,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,148,91,34,34,0
+2025-W51,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,98,56,21,20,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,32,12,0,0,0
+2025-W47,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,49,17,6,5,0
+2025-W06,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,138,58,23,21,0
+2025-W17,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,130,81,32,28,0
+2025-W45,H008,J J Hospital,Mumbai,Mumbai City,Influenza,143,55,21,17,1
+2025-W06,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,152,73,18,14,3
+2025-W50,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,81,38,6,3,0
+2026-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,96,57,18,15,0
+2025-W48,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,101,45,9,7,0
+2025-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,120,73,22,20,0
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,126,52,17,16,0
+2026-W28,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,33,18,8,8,0
+2026-W10,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,48,14,7,4,0
+2026-W13,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,153,72,13,13,0
+2025-W05,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,54,31,14,12,1
+2026-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,91,39,14,10,0
+2025-W05,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,107,73,18,15,0
+2025-W17,H008,J J Hospital,Mumbai,Mumbai City,Influenza,118,78,16,12,0
+2025-W44,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,154,104,38,36,0
+2025-W34,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,153,85,12,12,0
+2026-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,71,34,18,15,0
+2026-W11,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,32,23,7,4,0
+2025-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,60,23,10,7,0
+2026-W05,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,86,42,8,7,0
+2025-W36,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,106,59,25,24,0
+2026-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,104,60,16,14,0
+2025-W48,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,115,57,24,23,0
+2025-W44,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,111,45,10,10,0
+2026-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,128,73,28,24,0
+2025-W15,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,118,64,28,25,2
+2026-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,68,26,8,8,0
+2025-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,44,26,9,8,0
+2025-W31,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,76,50,22,19,0
+2025-W50,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,122,72,17,14,1
+2025-W02,H008,J J Hospital,Mumbai,Mumbai City,Influenza,134,55,19,15,0
+2025-W01,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,131,88,13,9,0
+2026-W21,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,129,76,15,14,1
+2025-W52,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,52,34,13,13,0
+2026-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,157,64,12,9,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,117,49,7,4,0
+2026-W05,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,141,63,21,20,0
+2025-W13,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,148,76,16,14,0
+2026-W25,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,98,50,15,13,0
+2025-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,102,51,8,7,1
+2026-W15,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,66,30,8,6,0
+2025-W30,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,136,56,13,12,0
+2025-W52,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,70,40,13,12,0
+2025-W28,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,48,18,5,4,0
+2025-W30,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,38,20,3,3,0
+2026-W09,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,75,32,13,13,0
+2025-W07,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,101,72,30,29,0
+2025-W09,H008,J J Hospital,Mumbai,Mumbai City,Influenza,37,17,3,1,0
+2025-W12,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,75,48,8,6,0
+2025-W50,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,153,77,14,10,0
+2025-W48,H008,J J Hospital,Mumbai,Mumbai City,Influenza,53,28,15,14,0
+2026-W20,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,142,68,23,23,0
+2025-W46,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,33,13,2,2,0
+2026-W13,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,91,33,9,8,0
+2026-W23,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,118,77,23,19,0
+2025-W19,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,135,91,36,32,0
+2026-W23,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,102,39,11,11,0
+2026-W30,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,95,43,8,7,0
+2026-W23,H008,J J Hospital,Mumbai,Mumbai City,Influenza,125,49,19,15,0
+2025-W48,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,148,94,33,27,2
+2025-W49,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,93,49,15,12,0
+2026-W12,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,63,33,11,11,0
+2025-W39,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,41,26,10,10,0
+2025-W38,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,73,35,14,10,0
+2026-W17,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,42,19,9,8,0
+2025-W15,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,75,35,7,6,0
+2025-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,102,48,14,10,0
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,73,47,10,8,0
+2025-W20,H008,J J Hospital,Mumbai,Mumbai City,Influenza,126,59,19,16,0
+2025-W34,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,121,62,16,15,0
+2026-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,96,61,13,11,0
+2026-W12,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,102,65,17,14,0
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,50,32,11,7,0
+2025-W34,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,56,31,12,12,0
+2026-W20,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,48,33,13,10,0
+2026-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,91,58,12,11,0
+2025-W50,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,150,68,25,23,0
+2026-W04,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,121,78,20,17,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Influenza,114,69,24,21,0
+2026-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,87,49,18,16,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,122,50,11,11,0
+2025-W38,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,96,43,12,10,0
+2025-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,131,71,14,10,0
+2026-W07,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,41,20,6,6,0
+2026-W12,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,129,68,19,19,0
+2026-W02,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,50,34,12,8,0
+2025-W11,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,108,50,10,8,0
+2025-W49,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,107,75,21,20,0
+2025-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,36,19,7,7,0
+2025-W08,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,82,29,14,12,0
+2025-W34,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,68,35,12,11,0
+2025-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,142,88,14,10,0
+2026-W17,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,72,38,17,15,0
+2025-W30,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,138,62,12,10,1
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,77,38,9,9,0
+2026-W09,H008,J J Hospital,Mumbai,Mumbai City,Influenza,75,53,12,11,0
+2025-W23,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,90,50,17,13,0
+2025-W28,H008,J J Hospital,Mumbai,Mumbai City,Influenza,125,62,25,24,0
+2025-W51,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,44,14,6,2,0
+2025-W40,H008,J J Hospital,Mumbai,Mumbai City,Influenza,98,60,22,20,0
+2026-W25,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,46,16,8,7,0
+2025-W46,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,132,56,21,18,0
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,95,35,9,7,1
+2025-W25,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,141,100,19,17,0
+2025-W42,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,153,97,20,16,0
+2025-W47,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,38,22,3,0,0
+2026-W08,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,110,62,11,9,0
+2026-W27,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,61,23,5,1,0
+2026-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,103,49,11,8,0
+2025-W43,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,39,28,13,11,0
+2025-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,158,88,19,17,0
+2025-W44,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,35,20,8,7,0
+2026-W26,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,43,26,12,10,0
+2026-W12,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,76,31,10,8,0
+2025-W25,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,31,15,5,1,0
+2026-W01,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,141,59,21,17,0
+2025-W28,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,99,33,13,11,0
+2025-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,111,72,25,24,0
+2026-W28,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,60,36,11,11,0
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,119,45,21,16,1
+2025-W35,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,152,73,26,22,0
+2025-W48,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,125,70,30,26,0
+2026-W01,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,121,50,13,13,0
+2025-W08,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,41,24,8,4,0
+2026-W24,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,140,83,17,16,0
+2025-W46,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,131,56,17,17,0
+2025-W33,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,160,82,24,23,0
+2025-W25,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,58,32,6,6,0
+2025-W37,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,140,84,26,22,0
+2025-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,85,53,22,21,1
+2026-W12,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,125,67,27,24,0
+2025-W20,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,113,55,25,21,0
+2025-W17,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,126,46,13,11,0
+2026-W13,H008,J J Hospital,Mumbai,Mumbai City,Influenza,38,27,8,4,0
+2025-W03,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,43,14,2,2,0
+2026-W22,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,90,39,3,3,0
+2025-W15,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,51,23,5,2,0
+2025-W06,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,55,30,12,12,0
+2025-W31,H008,J J Hospital,Mumbai,Mumbai City,Influenza,87,37,16,14,0
+2026-W11,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,145,55,17,16,0
+2025-W48,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,149,73,32,28,0
+2025-W07,H008,J J Hospital,Mumbai,Mumbai City,Influenza,84,34,8,6,0
+2025-W39,H008,J J Hospital,Mumbai,Mumbai City,Influenza,138,84,30,27,0
+2025-W45,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,74,32,13,12,0
+2025-W51,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,154,92,19,17,0
+2026-W29,H008,J J Hospital,Mumbai,Mumbai City,Influenza,90,64,15,14,0
+2025-W41,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,56,28,8,5,0
+2026-W07,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,69,43,18,15,0
+2026-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,48,14,7,4,0
+2025-W40,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,105,47,18,16,0
+2025-W07,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,106,70,16,16,0
+2025-W14,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,140,74,33,29,0
+2026-W27,H008,J J Hospital,Mumbai,Mumbai City,Influenza,100,58,10,10,0
+2026-W15,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,79,48,7,3,0
+2025-W43,H008,J J Hospital,Mumbai,Mumbai City,Influenza,83,33,8,6,0
+2025-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,129,77,30,28,0
+2025-W48,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,148,59,14,14,0
+2025-W08,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,107,47,17,13,0
+2025-W16,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,108,68,17,17,0
+2025-W36,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,83,36,13,8,1
+2025-W38,H008,J J Hospital,Mumbai,Mumbai City,Influenza,61,23,9,5,0
+2025-W48,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,40,29,10,7,0
+2025-W20,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,118,46,19,19,0
+2026-W10,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,31,18,3,0,0
+2025-W29,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,52,26,4,4,0
+2025-W15,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,106,53,9,5,0
+2026-W14,H008,J J Hospital,Mumbai,Mumbai City,Influenza,144,78,20,16,1
+2026-W02,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,130,90,27,24,0
+2026-W14,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,139,51,23,21,0
+2026-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,87,51,20,17,0
+2025-W37,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,136,90,20,19,0
+2025-W09,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,98,47,14,10,0
+2025-W03,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,54,34,6,3,0
+2026-W23,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,96,62,18,15,0
+2025-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,121,80,32,32,0
+2025-W34,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,106,62,21,20,0
+2025-W46,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,99,42,19,17,1
+2025-W44,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,147,79,21,20,0
+2026-W12,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,100,40,13,10,0
+2025-W08,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,92,48,13,12,0
+2025-W17,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,43,16,6,3,0
+2026-W27,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,37,15,2,2,0
+2025-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,88,41,18,17,0
+2025-W12,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,89,37,13,11,0
+2025-W33,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,150,52,12,8,0
+2026-W24,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,157,68,16,15,0
+2025-W10,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,147,69,29,29,0
+2026-W12,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,69,37,14,10,1
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,141,61,17,14,0
+2026-W28,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,87,47,13,11,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Influenza,89,52,19,15,0
+2026-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,36,15,4,1,0
+2026-W23,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,73,26,8,4,0
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,127,80,20,16,0
+2025-W46,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,52,36,9,8,0
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,134,74,16,14,0
+2025-W51,H008,J J Hospital,Mumbai,Mumbai City,Influenza,85,41,18,18,0
+2025-W23,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,106,60,15,10,1
+2025-W52,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,132,71,26,24,1
+2026-W07,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,106,67,29,27,0
+2026-W07,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,38,21,6,5,0
+2025-W31,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,150,65,22,18,0
+2025-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,145,55,21,21,0
+2026-W02,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,78,38,12,12,0
+2025-W02,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,82,55,14,12,0
+2025-W03,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,108,52,18,14,0
+2026-W07,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,76,30,9,5,0
+2026-W26,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,70,45,9,7,0
+2025-W49,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,100,43,8,4,0
+2025-W20,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,103,61,16,13,0
+2025-W32,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,105,72,22,20,0
+2026-W14,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,47,26,6,5,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,139,65,22,18,0
+2026-W12,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,90,49,18,15,0
+2026-W09,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,123,46,14,10,0
+2025-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,83,51,13,10,0
+2026-W29,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,155,85,11,7,0
+2025-W24,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,140,93,26,24,0
+2025-W41,H008,J J Hospital,Mumbai,Mumbai City,Influenza,35,16,3,3,0
+2026-W12,H008,J J Hospital,Mumbai,Mumbai City,Influenza,155,60,16,12,0
+2026-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,140,72,26,22,1
+2025-W46,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,30,16,3,0,0
+2025-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,42,31,9,9,0
+2025-W49,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,62,36,13,9,0
+2025-W18,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,35,17,4,0,0
+2026-W16,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,103,57,18,17,0
+2025-W11,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,46,17,1,1,0
+2025-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,84,47,18,16,0
+2026-W12,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,31,15,2,1,0
+2025-W49,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,57,24,10,9,0
+2025-W37,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,70,36,6,3,0
+2026-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,140,67,17,15,0
+2026-W12,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,115,61,26,23,0
+2025-W06,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,147,91,31,27,0
+2026-W23,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,87,48,15,15,0
+2025-W46,H008,J J Hospital,Mumbai,Mumbai City,Influenza,135,76,21,16,1
+2026-W26,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,77,46,18,15,0
+2025-W47,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,158,79,28,27,0
+2025-W45,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,97,60,25,24,0
+2026-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,88,38,7,4,0
+2026-W29,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,95,37,13,10,0
+2026-W05,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,118,74,26,25,0
+2025-W31,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,58,33,12,8,0
+2025-W11,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,82,50,9,6,0
+2026-W27,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,38,25,9,5,0
+2025-W08,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,151,106,44,40,0
+2026-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,136,61,12,11,0
+2025-W15,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,88,58,18,17,1
+2025-W30,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,43,24,3,2,0
+2025-W24,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,46,20,11,9,0
+2026-W06,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,75,47,18,15,0
+2025-W51,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,92,39,17,14,0
+2025-W41,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,77,37,5,2,0
+2026-W16,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,118,52,22,20,0
+2025-W06,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,131,54,10,10,0
+2026-W10,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,96,30,6,3,0
+2025-W14,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,132,54,16,15,0
+2025-W30,H008,J J Hospital,Mumbai,Mumbai City,Influenza,99,54,15,12,0
+2025-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,32,11,3,2,0
+2025-W48,H008,J J Hospital,Mumbai,Mumbai City,Influenza,123,64,25,21,1
+2025-W33,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,57,40,19,15,0
+2025-W33,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,82,29,7,5,0
+2025-W27,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,96,38,17,16,0
+2025-W27,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,158,57,10,10,0
+2025-W50,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,141,63,24,21,0
+2025-W04,H008,J J Hospital,Mumbai,Mumbai City,Influenza,77,36,9,5,1
+2025-W48,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,156,69,19,18,0
+2025-W17,H008,J J Hospital,Mumbai,Mumbai City,Influenza,147,60,13,10,0
+2026-W13,H008,J J Hospital,Mumbai,Mumbai City,Influenza,133,65,21,21,0
+2025-W37,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,146,89,27,24,0
+2025-W12,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,79,29,6,3,0
+2026-W11,H008,J J Hospital,Mumbai,Mumbai City,Influenza,101,57,18,14,0
+2026-W11,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,124,83,38,36,1
+2025-W23,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,91,60,8,7,0
+2025-W47,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,65,29,12,11,0
+2026-W18,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,76,51,13,9,0
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,149,80,12,8,0
+2025-W09,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,51,18,3,0,0
+2026-W16,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,58,39,10,7,0
+2025-W04,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,120,72,30,30,0
+2026-W31,H008,J J Hospital,Mumbai,Mumbai City,Influenza,38,11,5,1,0
+2025-W36,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,126,51,8,8,0
+2025-W02,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,48,20,6,2,0
+2026-W04,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,124,72,26,22,0
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,78,38,7,6,0
+2025-W37,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,141,67,28,28,0
+2025-W37,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,66,27,10,7,0
+2025-W41,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,47,28,11,11,0
+2026-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,37,23,3,3,0
+2025-W45,H008,J J Hospital,Mumbai,Mumbai City,Influenza,32,17,10,10,0
+2026-W19,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,88,57,17,15,0
+2025-W25,H008,J J Hospital,Mumbai,Mumbai City,Influenza,139,95,14,10,0
+2026-W04,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,70,42,10,8,0
+2025-W18,H008,J J Hospital,Mumbai,Mumbai City,Influenza,56,30,10,9,0
+2025-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,158,108,45,42,0
+2025-W08,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,145,50,21,21,0
+2026-W11,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,136,54,14,13,0
+2026-W03,H008,J J Hospital,Mumbai,Mumbai City,Influenza,120,65,13,11,1
+2025-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,43,25,7,4,0
+2025-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,96,65,30,29,0
+2025-W17,H008,J J Hospital,Mumbai,Mumbai City,Influenza,77,46,17,16,0
+2025-W30,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,53,25,7,6,0
+2026-W19,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,56,29,7,6,0
+2025-W52,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,152,91,35,32,0
+2026-W22,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,134,69,10,10,0
+2026-W24,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,47,24,9,9,0
+2026-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,107,53,11,8,0
+2025-W39,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,138,56,14,11,1
+2026-W25,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,76,52,13,11,0
+2025-W10,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,78,41,16,15,0
+2025-W37,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,53,38,10,10,0
+2025-W04,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,137,84,12,11,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Influenza,55,28,11,8,0
+2025-W13,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,122,60,15,11,0
+2026-W01,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,117,59,14,12,1
+2025-W08,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,87,35,7,4,0
+2025-W36,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,131,61,10,6,0
+2025-W45,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,92,42,12,8,0
+2026-W30,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,134,68,26,24,0
+2026-W02,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,61,25,4,3,0
+2025-W47,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,159,89,21,19,0
+2025-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,45,18,4,4,0
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,66,25,6,4,0
+2025-W47,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,114,80,12,8,0
+2025-W03,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,96,33,15,13,0
+2026-W22,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,123,43,17,13,0
+2026-W29,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,43,30,12,12,0
+2026-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,147,84,18,15,0
+2025-W34,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,129,78,16,12,0
+2025-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,112,48,19,19,0
+2026-W13,H008,J J Hospital,Mumbai,Mumbai City,Influenza,30,18,5,4,0
+2026-W09,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,70,42,16,13,1
+2025-W38,H008,J J Hospital,Mumbai,Mumbai City,Influenza,136,89,17,11,2
+2025-W29,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,82,47,13,11,0
+2025-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,132,76,11,10,0
+2025-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,65,36,10,6,0
+2026-W29,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,116,55,16,15,0
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,142,90,29,25,0
+2025-W17,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,125,63,26,22,0
+2025-W12,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,33,12,3,0,0
+2025-W44,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,119,59,28,24,0
+2025-W21,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,101,67,17,15,0
+2026-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,99,63,13,12,0
+2025-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,120,68,25,23,0
+2026-W14,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,101,70,25,24,1
+2026-W20,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,125,49,8,3,1
+2026-W18,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,142,65,28,25,0
+2025-W02,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,121,51,15,14,0
+2026-W22,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,47,24,7,7,0
+2025-W45,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,151,69,15,14,1
+2025-W40,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,72,46,14,13,0
+2025-W35,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,59,31,11,10,0
+2025-W05,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,40,14,7,6,0
+2025-W37,H008,J J Hospital,Mumbai,Mumbai City,Influenza,147,102,16,12,0
+2025-W04,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,135,62,17,17,0
+2025-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,87,33,8,8,0
+2025-W26,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,150,67,29,27,1
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,84,43,8,5,0
+2025-W41,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,97,47,9,6,0
+2026-W29,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,100,48,9,5,0
+2026-W29,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,105,52,22,19,0
+2026-W30,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,75,53,14,11,0
+2025-W51,H008,J J Hospital,Mumbai,Mumbai City,Influenza,55,36,4,3,0
+2025-W25,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,98,51,9,7,0
+2025-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,71,30,9,5,0
+2026-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,93,51,17,12,1
+2025-W22,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,67,25,7,7,0
+2025-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,65,42,8,5,0
+2025-W46,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,126,75,16,13,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Influenza,132,88,14,10,0
+2025-W28,H008,J J Hospital,Mumbai,Mumbai City,Influenza,35,16,3,3,0
+2025-W17,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,127,72,13,10,0
+2025-W11,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,130,75,28,27,0
+2025-W06,H008,J J Hospital,Mumbai,Mumbai City,Influenza,97,64,19,17,0
+2025-W20,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,39,17,6,5,0
+2025-W25,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,46,34,9,7,0
+2025-W20,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,146,72,22,19,0
+2025-W18,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,157,101,47,43,0
+2026-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,41,34,16,12,1
+2025-W41,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,149,95,17,14,0
+2025-W39,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,71,48,16,12,0
+2025-W41,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,123,48,21,21,0
+2026-W25,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,125,41,15,14,0
+2025-W46,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,70,31,10,10,0
+2026-W07,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,56,25,6,6,0
+2025-W36,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,128,87,16,14,0
+2026-W28,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,88,49,13,13,0
+2025-W44,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,65,26,7,7,0
+2025-W45,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,144,60,9,6,0
+2025-W44,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,86,37,16,16,0
+2025-W04,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,83,50,22,22,0
+2025-W44,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,105,44,19,15,0
+2025-W08,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,39,25,0,0,0
+2026-W04,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,63,36,10,10,0
+2025-W34,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,127,79,24,20,1
+2026-W09,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,104,65,25,22,0
+2025-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,120,69,27,24,0
+2025-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,94,57,17,14,0
+2025-W36,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,128,83,22,18,1
+2025-W23,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,92,52,22,19,0
+2026-W03,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,81,45,14,11,1
+2025-W47,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,118,62,25,24,0
+2026-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,52,22,11,11,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,106,47,21,20,0
+2025-W39,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,155,61,16,15,0
+2025-W46,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,99,49,22,18,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Influenza,87,41,16,13,0
+2025-W45,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,126,53,16,13,0
+2025-W49,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,112,52,19,16,0
+2025-W08,H008,J J Hospital,Mumbai,Mumbai City,Influenza,77,47,9,6,0
+2026-W21,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,128,71,29,24,1
+2025-W28,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,108,64,23,21,0
+2026-W06,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,77,52,16,15,0
+2026-W11,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,78,40,9,8,0
+2025-W51,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,113,71,23,19,2
+2025-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,78,43,14,10,0
+2025-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,51,27,12,8,0
+2025-W11,H008,J J Hospital,Mumbai,Mumbai City,Influenza,47,32,11,7,0
+2025-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,120,42,7,5,0
+2025-W35,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,141,88,38,37,0
+2026-W07,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,145,57,13,10,0
+2025-W02,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,56,22,10,10,0
+2026-W03,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,100,66,18,16,0
+2025-W30,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,132,65,22,20,0
+2025-W03,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,99,56,25,24,0
+2026-W28,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,153,104,17,16,0
+2025-W45,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,64,26,13,11,0
+2025-W06,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,91,32,9,7,0
+2026-W26,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,32,12,5,2,0
+2025-W27,H008,J J Hospital,Mumbai,Mumbai City,Influenza,46,27,3,3,0
+2025-W47,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,69,33,12,11,0
+2025-W06,H008,J J Hospital,Mumbai,Mumbai City,Influenza,151,84,31,27,0
+2025-W01,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,137,78,26,25,0
+2026-W09,H008,J J Hospital,Mumbai,Mumbai City,Influenza,149,82,35,35,0
+2025-W34,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,113,42,16,14,0
+2025-W37,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,59,37,15,11,0
+2025-W03,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,66,37,10,6,0
+2025-W39,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,89,45,6,4,0
+2025-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,113,48,6,2,0
+2025-W52,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,158,66,18,14,0
+2025-W30,H008,J J Hospital,Mumbai,Mumbai City,Influenza,132,61,25,23,0
+2026-W08,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,99,66,15,13,0
+2025-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,159,93,16,16,0
+2025-W10,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,117,80,23,19,0
+2026-W31,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,80,38,18,15,0
+2026-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,86,61,14,10,0
+2026-W26,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,151,53,16,15,1
+2025-W21,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,30,19,5,3,0
+2025-W03,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,60,36,8,7,0
+2025-W14,H008,J J Hospital,Mumbai,Mumbai City,Influenza,130,54,17,13,0
+2025-W15,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,45,25,8,4,0
+2025-W30,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,39,25,6,5,0
+2025-W38,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,43,24,5,3,0
+2026-W11,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,94,65,23,23,0
+2025-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,133,82,19,15,0
+2025-W42,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,38,16,4,2,0
+2026-W07,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,36,17,9,5,0
+2025-W31,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,113,41,11,10,0
+2025-W45,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,123,44,20,17,0
+2026-W14,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,89,53,12,8,0
+2026-W11,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,127,67,18,17,0
+2025-W23,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,130,88,36,36,0
+2025-W09,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,147,59,22,21,0
+2025-W48,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,40,20,9,6,0
+2025-W49,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,63,37,13,12,0
+2025-W01,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,82,32,5,5,0
+2026-W14,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,100,63,12,10,0
+2026-W16,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,89,33,9,6,0
+2025-W32,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,80,47,15,12,0
+2025-W05,H008,J J Hospital,Mumbai,Mumbai City,Influenza,71,32,9,5,1
+2025-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,103,39,10,6,0
+2025-W19,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,100,56,24,22,0
+2025-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,53,30,6,3,0
+2025-W39,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,62,23,6,6,0
+2025-W25,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,125,89,25,22,0
+2025-W07,H008,J J Hospital,Mumbai,Mumbai City,Influenza,104,71,17,15,0
+2025-W03,H008,J J Hospital,Mumbai,Mumbai City,Influenza,95,61,21,20,0
+2025-W33,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,102,49,16,12,1
+2025-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,44,28,8,7,0
+2026-W06,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,139,61,21,20,0
+2025-W29,H008,J J Hospital,Mumbai,Mumbai City,Influenza,45,21,3,3,0
+2025-W14,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,137,81,28,26,0
+2025-W50,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,89,46,14,9,1
+2025-W26,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,154,63,20,16,0
+2025-W52,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,40,20,7,3,0
+2026-W16,H008,J J Hospital,Mumbai,Mumbai City,Influenza,77,52,22,20,0
+2026-W22,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,39,15,4,0,0
+2025-W45,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,147,81,29,25,0
+2026-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,34,19,4,2,0
+2026-W20,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,110,43,17,14,1
+2025-W27,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,133,80,27,25,0
+2025-W20,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,77,49,21,21,0
+2026-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,66,32,7,5,0
+2026-W06,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,75,48,9,6,0
+2026-W31,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,153,90,28,27,0
+2025-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,33,12,5,4,1
+2025-W17,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,157,58,12,10,0
+2026-W18,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,58,36,9,5,1
+2025-W40,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,109,49,9,7,0
+2026-W01,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,41,21,7,3,0
+2025-W45,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,44,25,7,5,0
+2026-W14,H008,J J Hospital,Mumbai,Mumbai City,Influenza,89,38,17,13,0
+2026-W01,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,96,56,15,12,0
+2025-W06,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,126,47,13,10,0
+2025-W48,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,89,37,9,5,0
+2026-W07,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,109,69,29,26,0
+2025-W46,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,56,24,7,7,0
+2025-W50,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,42,20,11,8,0
+2025-W47,H008,J J Hospital,Mumbai,Mumbai City,Influenza,72,32,9,7,0
+2026-W15,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,138,80,34,33,0
+2026-W29,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,69,38,13,12,1
+2026-W26,H008,J J Hospital,Mumbai,Mumbai City,Influenza,34,21,7,4,0
+2025-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,142,84,21,19,0
+2025-W13,H008,J J Hospital,Mumbai,Mumbai City,Influenza,55,34,10,7,0
+2025-W29,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,159,111,37,33,1
+2026-W19,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,39,27,3,2,0
+2026-W24,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,112,67,24,24,0
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,131,45,9,9,0
+2026-W28,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,57,29,11,10,0
+2025-W47,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,127,89,35,31,0
+2026-W23,H008,J J Hospital,Mumbai,Mumbai City,Influenza,152,74,17,17,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,145,98,23,22,0
+2026-W11,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,76,40,10,8,0
+2025-W48,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,53,25,11,11,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,42,23,6,6,0
+2025-W23,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,153,58,8,8,0
+2026-W22,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,80,46,14,14,0
+2025-W50,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,53,28,5,3,0
+2025-W33,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,136,65,22,21,0
+2025-W21,H008,J J Hospital,Mumbai,Mumbai City,Influenza,156,82,20,18,1
+2026-W10,H008,J J Hospital,Mumbai,Mumbai City,Influenza,104,74,17,17,0
+2026-W02,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,40,11,4,2,0
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,40,29,11,8,0
+2026-W06,H008,J J Hospital,Mumbai,Mumbai City,Influenza,94,60,27,24,0
+2025-W44,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,147,97,22,18,0
+2026-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,122,65,15,12,0
+2025-W16,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,107,70,30,28,0
+2025-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,69,41,9,6,0
+2025-W06,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,153,93,19,15,0
+2025-W48,H008,J J Hospital,Mumbai,Mumbai City,Influenza,85,54,9,7,0
+2025-W36,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,138,65,16,12,0
+2026-W31,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,77,54,14,10,0
+2025-W18,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,116,57,24,24,0
+2026-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,92,45,19,18,0
+2026-W16,H008,J J Hospital,Mumbai,Mumbai City,Influenza,66,30,10,8,0
+2025-W13,H008,J J Hospital,Mumbai,Mumbai City,Influenza,98,48,12,11,0
+2025-W22,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,114,70,26,22,1
+2025-W35,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,81,48,13,12,0
+2025-W47,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,30,22,8,4,0
+2025-W11,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,139,77,34,32,0
+2025-W41,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,64,38,9,6,0
+2026-W30,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,101,62,8,8,0
+2025-W28,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,137,89,31,26,1
+2025-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,33,14,8,4,0
+2025-W02,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,79,46,7,4,0
+2026-W29,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,152,70,21,20,0
+2025-W33,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,118,45,14,13,0
+2026-W14,H008,J J Hospital,Mumbai,Mumbai City,Influenza,50,24,5,3,0
+2025-W43,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,139,83,18,16,0
+2026-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,46,24,6,6,0
+2025-W19,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,81,33,13,10,0
+2026-W19,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,79,48,20,20,0
+2026-W24,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,152,63,23,21,0
+2025-W44,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,113,66,19,17,0
+2025-W39,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,159,81,25,22,1
+2026-W26,H008,J J Hospital,Mumbai,Mumbai City,Influenza,74,47,17,14,0
+2025-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,92,35,9,5,0
+2025-W13,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,54,36,8,5,0
+2025-W01,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,41,22,6,3,0
+2025-W37,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,148,89,14,11,0
+2025-W42,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,127,46,23,20,0
+2025-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,141,66,26,26,0
+2025-W12,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,67,43,20,18,0
+2025-W52,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,102,47,15,15,0
+2026-W30,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,88,38,14,12,0
+2026-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,74,28,9,5,0
+2025-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,48,35,13,10,1
+2026-W30,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,38,12,3,0,0
+2025-W34,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,36,17,6,4,0
+2025-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,32,10,3,3,0
+2025-W13,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,52,20,5,2,1
+2026-W09,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,132,85,36,33,0
+2025-W17,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,76,53,13,13,0
+2025-W36,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,120,83,18,18,0
+2026-W13,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,124,62,28,28,0
+2026-W04,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,137,82,29,28,0
+2025-W03,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,39,16,7,5,0
+2026-W24,H008,J J Hospital,Mumbai,Mumbai City,Influenza,144,54,22,21,0
+2025-W43,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,117,55,10,10,0
+2025-W18,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,66,45,5,3,0
+2026-W27,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,76,44,12,8,0
+2025-W49,H008,J J Hospital,Mumbai,Mumbai City,Influenza,84,35,16,15,0
+2025-W48,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,120,78,29,29,0
+2026-W24,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,32,20,6,5,0
+2026-W26,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,65,34,14,13,0
+2025-W36,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,90,44,17,15,0
+2025-W15,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,50,29,11,10,0
+2025-W02,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,54,26,13,8,1
+2025-W34,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,61,30,10,5,1
+2026-W13,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,123,83,13,13,0
+2025-W44,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,36,14,8,7,0
+2026-W11,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,104,51,18,17,1
+2026-W26,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,133,84,32,29,0
+2026-W10,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,129,82,34,31,0
+2026-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,114,62,23,20,0
+2026-W02,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,65,39,8,4,0
+2025-W22,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,128,86,23,18,1
+2026-W26,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,106,70,12,12,0
+2026-W23,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,124,51,19,16,0
+2026-W24,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,85,55,24,20,2
+2026-W23,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,55,29,12,8,0
+2025-W02,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,50,24,2,2,0
+2025-W33,H008,J J Hospital,Mumbai,Mumbai City,Influenza,145,98,38,37,1
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,139,62,28,27,0
+2025-W11,H008,J J Hospital,Mumbai,Mumbai City,Influenza,74,31,15,13,0
+2025-W33,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,71,39,7,4,0
+2026-W01,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,125,84,29,27,0
+2026-W03,H008,J J Hospital,Mumbai,Mumbai City,Influenza,140,87,20,19,0
+2026-W02,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,115,43,10,7,0
+2025-W35,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,91,47,17,15,0
+2026-W27,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,71,35,6,4,0
+2025-W51,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,87,56,16,12,0
+2025-W11,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,96,56,17,16,0
+2025-W51,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,32,18,7,3,1
+2025-W36,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,136,76,14,13,0
+2025-W33,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,119,59,13,9,0
+2025-W33,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,32,20,4,2,0
+2026-W10,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,121,79,21,17,0
+2025-W13,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,36,14,6,2,0
+2025-W52,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,69,41,6,3,0
+2025-W32,H008,J J Hospital,Mumbai,Mumbai City,Influenza,138,65,21,19,1
+2025-W29,H008,J J Hospital,Mumbai,Mumbai City,Influenza,152,59,27,23,0
+2025-W20,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,97,56,22,19,0
+2025-W37,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,73,32,16,11,1
+2025-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,52,34,14,10,0
+2025-W03,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,100,69,30,27,0
+2025-W34,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,153,72,20,19,0
+2025-W12,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,108,58,23,20,0
+2025-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,136,85,27,24,0
+2025-W47,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,153,85,26,23,0
+2025-W36,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,57,31,5,1,0
+2025-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Influenza,90,49,8,6,1
+2026-W21,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,97,50,11,9,0
+2026-W06,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,54,27,9,9,0
+2025-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,40,20,9,8,0
+2025-W40,H002,Nair Hospital,Mumbai,Mumbai City,Influenza,60,20,6,3,0
+2025-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,70,46,18,15,0
+2025-W07,H008,J J Hospital,Mumbai,Mumbai City,Influenza,136,87,26,22,0
+2025-W17,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,34,20,8,6,0
+2026-W25,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Influenza,64,25,3,3,0
+2025-W35,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,132,70,26,24,0
+2025-W41,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,85,38,9,9,0
+2025-W34,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,112,47,18,14,1
+2026-W08,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,132,89,32,31,0
+2025-W41,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,107,75,30,29,0
+2026-W06,H006,Bhaktivedanta Hospital,Thane,Thane,Influenza,38,18,6,3,0
+2025-W20,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,110,41,17,14,1
+2025-W46,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,109,56,10,8,0
+2025-W49,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,125,67,24,19,1
+2025-W48,H009,Mira Road Hospital,Mira Bhayandar,Thane,Influenza,31,16,3,3,0
+2026-W26,H001,KEM Hospital,Mumbai,Mumbai City,Influenza,155,94,25,21,0
+2026-W05,H005,Sion Hospital,Mumbai,Mumbai City,Influenza,120,74,30,29,0
+2026-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Influenza,58,23,6,3,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,132,82,22,18,0
+2026-W04,H008,J J Hospital,Mumbai,Mumbai City,Influenza,56,35,14,9,1
+2025-W34,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Influenza,146,95,21,17,0

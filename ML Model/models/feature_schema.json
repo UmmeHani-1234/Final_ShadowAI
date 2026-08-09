@@ -1,0 +1,15 @@
+{
+  "features": [
+    "cases_7d_avg",
+    "cases_14d_avg",
+    "case_growth_7d",
+    "case_growth_14d",
+    "admission_growth_7d",
+    "admission_growth_14d",
+    "historical_baseline",
+    "baseline_deviation",
+    "week_sin",
+    "week_cos"
+  ],
+  "notes": "Weather is not joined: its locations/timestamps have no verified join key/coverage for weekly city surveillance. Population only uses exact census city matches."
+}

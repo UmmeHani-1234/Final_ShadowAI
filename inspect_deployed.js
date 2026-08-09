@@ -1,0 +1,20 @@
+const fs = require('fs');
+const fetch = require('node:fetch');
+(async () => {
+  const url = 'https://pulse-health-frontend.vercel.app';
+  const htmlRes = await fetch(url);
+  const html = await htmlRes.text();
+  console.log('HTML STATUS', htmlRes.status);
+  const scriptMatch = html.match(/<script[^>]+src="([^"]+)"/);
+  console.log('SCRIPT SRC', scriptMatch && scriptMatch[1]);
+  console.log('HTML HAS LOCALHOST', html.includes('localhost:5000') || html.includes('localhost:3000') || html.includes('127.0.0.1'));
+  if (!scriptMatch) return;
+  const jsUrl = scriptMatch[1].startsWith('http') ? scriptMatch[1] : 'https://pulse-health-frontend.vercel.app' + scriptMatch[1];
+  const jsRes = await fetch(jsUrl);
+  const js = await jsRes.text();
+  console.log('JS STATUS', jsRes.status);
+  console.log('JS CONTAINS final-codeamble', js.includes('final-codeamble'));
+  console.log('JS CONTAINS localhost', js.includes('localhost:5000') || js.includes('localhost:3000') || js.includes('127.0.0.1'));
+  console.log('JS CONTAINS VITE_API_URL', js.includes('VITE_API_URL'));
+  console.log('SAMPLE', js.slice(0, 1000));
+})();

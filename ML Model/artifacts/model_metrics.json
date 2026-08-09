@@ -1,0 +1,137 @@
+{
+  "data_quality": {
+    "removed_invalid_dates": 0,
+    "removed_negative_counts": 0,
+    "duplicate_keys": 2000,
+    "limitations": []
+  },
+  "target_definition": "target=1 when the mean of actual observations dated 7--14 days ahead exceeds the disease/location past-only expanding 75th-percentile confirmed-case baseline. Rows with no observation in that calendar horizon are excluded.",
+  "prediction_horizon_days": "7 through 14 inclusive; see artifacts/target_validation.csv.",
+  "weather_integration": "UNAVAILABLE: Weather integration requires a compatible date/location key. Weather records cover local points in 2024 whereas surveillance is city-level weekly 2025--2026.",
+  "historical_epidemiology_integration": "UNAVAILABLE: Workbook has 2022--2025 sub-city Region/District records but no verified City mapping compatible with the surveillance CSV city aggregation; joining would require assumptions.",
+  "hospital_data_integration": "UNAVAILABLE: No dedicated hospital surveillance dataset is currently connected. Admissions remain disease-surveillance fields only.",
+  "leakage_prevention": "Features use shifted past observations only; target uses future activity only; chronological 60/20/20 date split; feature imputation fit on train only.",
+  "chikungunya": {
+    "status": "trained",
+    "rows": 294,
+    "class_distribution": {
+      "0.0": 269,
+      "1.0": 25
+    },
+    "date_ranges": {
+      "train": [
+        "2025-01-20",
+        "2025-12-08"
+      ],
+      "validation": [
+        "2025-12-15",
+        "2026-03-30"
+      ],
+      "test": [
+        "2026-04-06",
+        "2026-07-20"
+      ]
+    },
+    "sample_count": 63,
+    "positive_count": 2,
+    "negative_count": 61,
+    "roc_auc": 0.21311475409836067,
+    "pr_auc": 0.02944862155388471,
+    "accuracy": 0.8412698412698413,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        53,
+        8
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "dengue": {
+    "status": "trained",
+    "rows": 301,
+    "class_distribution": {
+      "0.0": 256,
+      "1.0": 45
+    },
+    "date_ranges": {
+      "train": [
+        "2025-01-20",
+        "2025-12-08"
+      ],
+      "validation": [
+        "2025-12-15",
+        "2026-03-30"
+      ],
+      "test": [
+        "2026-04-06",
+        "2026-07-20"
+      ]
+    },
+    "sample_count": 64,
+    "positive_count": 12,
+    "negative_count": 52,
+    "roc_auc": 0.7019230769230769,
+    "pr_auc": 0.3148212622568445,
+    "accuracy": 0.75,
+    "precision": 0.16666666666666666,
+    "recall": 0.08333333333333333,
+    "f1": 0.1111111111111111,
+    "confusion_matrix": [
+      [
+        47,
+        5
+      ],
+      [
+        11,
+        1
+      ]
+    ]
+  },
+  "influenza": {
+    "status": "trained",
+    "rows": 290,
+    "class_distribution": {
+      "0.0": 226,
+      "1.0": 64
+    },
+    "date_ranges": {
+      "train": [
+        "2025-01-13",
+        "2025-12-08"
+      ],
+      "validation": [
+        "2025-12-15",
+        "2026-03-30"
+      ],
+      "test": [
+        "2026-04-06",
+        "2026-07-20"
+      ]
+    },
+    "sample_count": 61,
+    "positive_count": 8,
+    "negative_count": 53,
+    "roc_auc": 0.5400943396226415,
+    "pr_auc": 0.2230754237013745,
+    "accuracy": 0.639344262295082,
+    "precision": 0.1111111111111111,
+    "recall": 0.25,
+    "f1": 0.15384615384615385,
+    "confusion_matrix": [
+      [
+        37,
+        16
+      ],
+      [
+        6,
+        2
+      ]
+    ]
+  }
+}

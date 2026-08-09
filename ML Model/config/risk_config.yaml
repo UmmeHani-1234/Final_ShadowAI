@@ -1,0 +1,10 @@
+random_seed: 42
+model_probability_medium: 0.40
+model_probability_high: 0.65
+anomaly_z_medium: 1.0
+anomaly_z_high: 2.0
+anomaly_min_history: 8
+anomaly_z_threshold: 2.0
+regional_growth_quantile_medium: 0.60
+regional_growth_quantile_high: 0.80
+minimum_training_rows: 40

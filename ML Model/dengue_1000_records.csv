@@ -1,0 +1,1001 @@
+Date/week,Hospital ID,Hospital Name,City,District,Disease,Suspected cases,Confirmed cases,Hospital admissions,Discharged,Deaths
+2025-W52,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,117,55,34,30,0
+2025-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,27,10,4,1,0
+2025-W49,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,115,70,38,35,1
+2026-W12,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,27,18,11,10,0
+2026-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,26,15,9,6,0
+2025-W04,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,26,15,5,4,0
+2025-W14,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,119,86,48,46,1
+2026-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,133,61,42,41,0
+2025-W28,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,31,20,11,8,0
+2025-W35,H008,J J Hospital,Mumbai,Mumbai City,Dengue,89,46,25,24,0
+2026-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,75,28,18,14,0
+2025-W13,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,56,36,23,20,0
+2025-W30,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,86,49,25,24,1
+2026-W18,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,96,60,32,32,0
+2026-W10,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,137,69,44,40,2
+2025-W02,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,26,14,9,8,0
+2025-W32,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,92,37,25,21,2
+2026-W21,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,83,39,25,23,0
+2026-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,76,56,36,34,1
+2025-W31,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,118,75,55,55,0
+2025-W37,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,56,32,19,18,1
+2026-W23,H008,J J Hospital,Mumbai,Mumbai City,Dengue,137,63,30,26,0
+2026-W30,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,90,55,37,34,0
+2025-W08,H008,J J Hospital,Mumbai,Mumbai City,Dengue,31,21,10,6,0
+2026-W02,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,32,20,15,11,0
+2025-W04,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,59,36,25,19,2
+2025-W46,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,77,44,22,21,0
+2026-W06,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,91,55,40,39,0
+2025-W17,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,128,81,46,44,2
+2025-W13,H008,J J Hospital,Mumbai,Mumbai City,Dengue,84,52,34,30,1
+2025-W15,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,116,74,40,38,1
+2025-W49,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,76,32,15,12,0
+2026-W16,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,30,17,14,9,2
+2025-W30,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,43,28,11,11,0
+2025-W01,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,82,56,26,25,1
+2026-W12,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,87,46,23,23,0
+2026-W17,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,100,42,24,23,0
+2026-W17,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,124,54,30,26,1
+2026-W28,H008,J J Hospital,Mumbai,Mumbai City,Dengue,26,12,8,8,0
+2025-W43,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,125,78,42,41,0
+2025-W35,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,111,49,22,19,0
+2026-W23,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,53,23,14,12,0
+2025-W36,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,106,54,34,34,0
+2025-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,41,19,10,6,0
+2025-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,100,53,32,28,0
+2025-W12,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,49,28,21,17,3
+2025-W35,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,111,67,48,46,1
+2025-W50,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,51,35,25,21,1
+2026-W09,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,132,80,38,35,0
+2025-W20,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,116,79,53,50,0
+2025-W25,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,80,50,37,33,0
+2025-W36,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,123,78,57,56,1
+2025-W16,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,96,51,24,21,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,116,60,25,21,0
+2025-W06,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,106,59,28,23,1
+2025-W33,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,89,49,36,36,0
+2025-W01,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,45,19,15,11,0
+2025-W37,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,98,68,31,30,1
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,58,31,18,15,0
+2026-W02,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,132,78,40,36,0
+2026-W23,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,75,54,34,32,0
+2025-W52,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,62,34,21,19,1
+2025-W17,H008,J J Hospital,Mumbai,Mumbai City,Dengue,98,63,34,34,0
+2026-W03,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,104,48,23,20,1
+2026-W09,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,75,30,14,14,0
+2025-W46,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,58,23,9,7,0
+2025-W26,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,60,39,21,20,0
+2026-W26,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,112,74,51,50,0
+2025-W38,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,123,67,33,31,1
+2025-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,37,25,16,15,0
+2025-W40,H008,J J Hospital,Mumbai,Mumbai City,Dengue,137,79,55,53,0
+2025-W33,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,77,33,16,16,0
+2025-W03,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,139,57,43,41,0
+2026-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,103,63,32,28,1
+2025-W20,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,137,82,40,34,2
+2025-W33,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,30,14,10,8,0
+2026-W17,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,86,58,43,43,0
+2026-W12,H008,J J Hospital,Mumbai,Mumbai City,Dengue,46,20,14,9,1
+2026-W31,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,102,61,34,32,0
+2025-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,87,51,28,25,1
+2025-W51,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,94,66,34,30,1
+2025-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,60,47,34,33,0
+2025-W05,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,98,54,26,25,0
+2025-W36,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,60,41,31,30,0
+2025-W13,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,128,73,52,48,1
+2025-W37,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,96,59,30,30,0
+2025-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,47,20,9,7,0
+2025-W15,H008,J J Hospital,Mumbai,Mumbai City,Dengue,45,22,16,13,0
+2026-W23,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,62,35,19,17,0
+2025-W24,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,49,30,17,14,0
+2025-W49,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,95,75,51,51,0
+2025-W51,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,80,56,25,24,0
+2026-W26,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,139,72,43,43,0
+2025-W29,H008,J J Hospital,Mumbai,Mumbai City,Dengue,79,55,34,31,0
+2025-W07,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,117,60,31,31,0
+2026-W15,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,75,46,24,21,1
+2025-W37,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,78,38,17,15,0
+2025-W36,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,53,27,14,10,0
+2025-W38,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,118,61,46,44,0
+2026-W29,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,138,57,34,32,0
+2025-W26,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,82,61,44,43,1
+2025-W34,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,41,26,13,11,0
+2025-W12,H008,J J Hospital,Mumbai,Mumbai City,Dengue,133,80,47,45,0
+2025-W51,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,77,46,23,21,0
+2026-W03,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,135,99,51,48,0
+2026-W10,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,133,59,36,32,0
+2025-W42,H008,J J Hospital,Mumbai,Mumbai City,Dengue,49,25,17,15,0
+2025-W44,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,83,57,35,30,1
+2026-W28,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,94,70,47,46,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,47,24,11,10,0
+2026-W30,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,119,83,59,57,0
+2025-W03,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,61,32,18,18,0
+2025-W33,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,40,22,14,10,0
+2025-W32,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,120,81,50,48,2
+2025-W30,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,49,29,13,12,0
+2025-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,86,53,24,21,0
+2025-W37,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,85,42,30,28,1
+2026-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,76,34,17,15,0
+2026-W05,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,114,48,27,27,0
+2025-W35,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,74,47,31,27,0
+2025-W11,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,129,69,29,29,0
+2025-W11,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,83,41,25,22,0
+2026-W25,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,105,44,33,30,1
+2025-W06,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,112,78,56,54,2
+2025-W42,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,124,75,54,53,0
+2025-W32,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,131,66,35,33,0
+2025-W17,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,128,64,47,46,0
+2026-W11,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,52,33,16,16,0
+2026-W13,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,46,27,19,17,0
+2025-W26,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,122,58,40,39,0
+2025-W22,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,99,50,29,29,0
+2025-W03,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,25,15,9,8,0
+2026-W08,H008,J J Hospital,Mumbai,Mumbai City,Dengue,70,36,13,10,0
+2025-W03,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,44,28,14,14,0
+2025-W02,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,112,66,37,34,1
+2025-W33,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,126,92,47,44,0
+2025-W33,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,98,68,32,31,0
+2025-W46,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,138,95,69,68,1
+2026-W21,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,127,79,58,54,2
+2026-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,108,67,41,39,0
+2025-W12,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,111,74,40,35,1
+2026-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,79,30,20,18,0
+2026-W09,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,117,65,32,29,0
+2025-W04,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,116,62,38,37,0
+2025-W36,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,30,16,7,6,0
+2025-W42,H008,J J Hospital,Mumbai,Mumbai City,Dengue,68,31,15,11,0
+2025-W02,H008,J J Hospital,Mumbai,Mumbai City,Dengue,127,59,31,28,0
+2025-W36,H008,J J Hospital,Mumbai,Mumbai City,Dengue,69,34,19,16,0
+2025-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,29,17,10,6,0
+2026-W24,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,61,40,31,28,0
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,26,9,5,3,0
+2025-W20,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,77,41,26,22,0
+2026-W28,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,74,35,19,18,0
+2026-W03,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,114,61,42,39,0
+2025-W01,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,43,32,21,21,0
+2025-W41,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,113,80,56,52,1
+2025-W19,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,94,67,49,49,0
+2025-W15,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,89,50,27,27,0
+2025-W44,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,126,57,38,37,0
+2025-W48,H008,J J Hospital,Mumbai,Mumbai City,Dengue,90,48,27,26,0
+2025-W23,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,131,54,29,25,0
+2025-W19,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,58,27,21,20,0
+2025-W30,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,42,21,15,15,0
+2026-W09,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,66,46,32,30,0
+2025-W22,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,45,31,19,18,1
+2025-W37,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,92,45,31,31,0
+2026-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,71,34,22,20,0
+2025-W32,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,35,20,9,5,0
+2026-W15,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,66,38,30,29,0
+2025-W42,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,56,26,13,12,0
+2025-W44,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,51,33,19,18,0
+2025-W44,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,26,14,8,4,0
+2026-W03,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,104,59,26,23,1
+2025-W05,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,108,81,49,49,0
+2025-W16,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,100,65,35,34,1
+2026-W23,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,91,53,30,27,0
+2025-W12,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,135,77,51,48,1
+2025-W52,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,38,14,9,7,1
+2026-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,49,30,12,8,1
+2025-W41,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,30,12,5,2,0
+2025-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,117,49,32,30,0
+2026-W31,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,58,33,24,24,0
+2025-W07,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,104,70,38,34,0
+2025-W36,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,62,31,17,13,0
+2025-W05,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,79,42,22,18,0
+2025-W13,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,109,73,35,35,0
+2025-W52,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,79,37,24,22,1
+2025-W42,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,37,17,11,11,0
+2026-W06,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,84,57,34,34,0
+2025-W45,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,107,47,22,22,0
+2025-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,123,47,25,21,1
+2026-W06,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,29,16,9,9,0
+2026-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,103,49,32,31,0
+2025-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,60,30,19,15,1
+2025-W11,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,34,16,6,2,1
+2025-W44,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,56,30,23,19,0
+2025-W08,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,70,47,25,20,2
+2025-W02,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,53,32,18,18,0
+2025-W03,H008,J J Hospital,Mumbai,Mumbai City,Dengue,87,40,24,24,0
+2025-W03,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,89,45,29,27,0
+2025-W41,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,136,91,62,62,0
+2026-W01,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,44,22,14,10,0
+2025-W20,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,34,21,14,11,0
+2025-W45,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,44,24,18,15,0
+2025-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,58,35,19,15,0
+2025-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,124,70,38,35,0
+2025-W47,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,99,63,40,37,0
+2025-W09,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,114,68,36,32,0
+2026-W29,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,133,88,50,46,0
+2026-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,114,49,31,27,1
+2025-W31,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,108,68,36,34,1
+2026-W25,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,94,39,18,15,0
+2025-W33,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,115,60,37,34,0
+2025-W14,H008,J J Hospital,Mumbai,Mumbai City,Dengue,81,45,26,22,1
+2026-W09,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,65,25,14,10,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,82,49,33,31,1
+2025-W05,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,26,16,11,8,0
+2025-W40,H008,J J Hospital,Mumbai,Mumbai City,Dengue,62,41,28,25,0
+2026-W16,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,134,87,47,43,1
+2026-W11,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,90,40,24,21,0
+2025-W50,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,67,41,29,29,0
+2026-W30,H008,J J Hospital,Mumbai,Mumbai City,Dengue,66,34,22,19,1
+2025-W33,H008,J J Hospital,Mumbai,Mumbai City,Dengue,116,53,31,31,0
+2025-W16,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,25,12,9,7,0
+2025-W25,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,27,17,9,5,0
+2025-W50,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,30,19,10,9,0
+2025-W03,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,100,53,36,33,0
+2025-W41,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,75,43,29,26,1
+2025-W33,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,108,71,31,28,0
+2026-W20,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,111,49,25,25,0
+2026-W01,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,70,46,32,30,0
+2025-W06,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,115,68,39,36,1
+2025-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,102,58,26,26,0
+2025-W51,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,27,20,10,6,0
+2025-W40,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,105,51,27,25,0
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,92,64,37,32,1
+2025-W48,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,54,31,18,14,0
+2025-W44,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,57,36,26,22,0
+2025-W47,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,64,36,22,18,0
+2025-W38,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,44,33,18,16,0
+2026-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,112,68,46,46,0
+2025-W27,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,32,10,4,0,0
+2026-W04,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,73,42,28,26,0
+2025-W09,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,112,46,26,21,1
+2025-W11,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,101,73,47,42,1
+2025-W45,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,114,83,44,43,0
+2026-W14,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,92,45,21,21,0
+2025-W15,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,65,50,30,29,0
+2026-W21,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,63,43,32,31,0
+2025-W41,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,36,23,10,10,0
+2025-W24,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,62,42,30,29,0
+2025-W32,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,91,54,27,25,0
+2025-W33,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,48,25,10,7,0
+2025-W29,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,98,59,30,26,0
+2025-W34,H008,J J Hospital,Mumbai,Mumbai City,Dengue,72,34,23,21,0
+2026-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,69,35,15,14,0
+2025-W37,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,66,30,21,19,0
+2025-W17,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,133,104,49,46,1
+2025-W32,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,133,62,32,29,1
+2026-W11,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,48,37,18,16,1
+2025-W24,H008,J J Hospital,Mumbai,Mumbai City,Dengue,43,19,11,9,0
+2025-W11,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,78,45,31,27,1
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,139,78,56,54,0
+2026-W10,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,112,64,36,32,2
+2025-W51,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,71,49,25,25,0
+2026-W20,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,43,24,19,18,0
+2026-W12,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,45,22,13,11,0
+2025-W08,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,50,36,25,21,0
+2025-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,60,38,24,22,0
+2026-W20,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,27,20,10,9,0
+2025-W17,H008,J J Hospital,Mumbai,Mumbai City,Dengue,58,39,19,16,0
+2025-W39,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,91,62,46,46,0
+2025-W30,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,77,31,19,18,0
+2026-W20,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,78,31,22,18,1
+2025-W08,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,106,58,32,32,0
+2025-W26,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,42,20,14,14,0
+2026-W13,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,131,64,45,44,1
+2026-W04,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,100,65,46,42,0
+2025-W13,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,125,90,45,43,1
+2025-W48,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,127,70,32,29,0
+2025-W13,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,106,66,36,35,1
+2025-W45,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,133,68,44,40,0
+2026-W02,H008,J J Hospital,Mumbai,Mumbai City,Dengue,78,49,34,33,0
+2025-W24,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,26,10,4,1,0
+2025-W29,H008,J J Hospital,Mumbai,Mumbai City,Dengue,67,47,31,31,0
+2026-W06,H008,J J Hospital,Mumbai,Mumbai City,Dengue,100,44,24,24,0
+2026-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,31,18,11,9,0
+2026-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,69,36,18,15,0
+2025-W44,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,114,73,48,47,1
+2026-W19,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,130,92,50,46,1
+2025-W49,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,71,51,34,34,0
+2025-W05,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,108,65,48,44,0
+2025-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,70,32,18,16,0
+2025-W08,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,68,47,36,33,0
+2025-W41,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,40,20,15,11,0
+2025-W18,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,43,18,14,12,1
+2025-W08,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,37,24,14,11,0
+2025-W44,H008,J J Hospital,Mumbai,Mumbai City,Dengue,33,22,15,14,0
+2026-W14,H008,J J Hospital,Mumbai,Mumbai City,Dengue,79,51,22,21,0
+2025-W09,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,78,39,24,20,2
+2026-W26,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,41,29,14,13,0
+2025-W20,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,140,58,31,27,0
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,93,57,34,33,0
+2025-W05,H008,J J Hospital,Mumbai,Mumbai City,Dengue,45,27,15,12,0
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,39,26,18,14,0
+2025-W24,H008,J J Hospital,Mumbai,Mumbai City,Dengue,130,84,41,36,1
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,84,47,24,21,0
+2025-W36,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,135,75,56,54,0
+2025-W47,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,124,91,59,58,0
+2025-W32,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,83,38,24,21,0
+2025-W21,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,125,58,37,33,2
+2025-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,135,88,47,43,0
+2025-W06,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,108,81,55,53,2
+2026-W15,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,114,53,31,30,0
+2025-W14,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,58,34,22,18,2
+2026-W13,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,93,60,42,40,0
+2025-W20,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,119,62,40,38,0
+2025-W16,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,107,65,32,28,0
+2025-W06,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,121,67,37,37,0
+2026-W17,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,90,43,29,27,0
+2025-W20,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,53,27,20,17,0
+2026-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,106,65,36,36,0
+2026-W28,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,26,13,8,5,0
+2026-W02,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,44,30,18,16,0
+2026-W21,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,121,78,45,43,0
+2025-W10,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,77,57,30,29,1
+2025-W45,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,92,68,35,34,1
+2025-W27,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,78,41,29,27,0
+2025-W17,H008,J J Hospital,Mumbai,Mumbai City,Dengue,67,43,19,16,0
+2026-W17,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,67,32,20,19,0
+2025-W10,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,106,69,44,41,1
+2026-W29,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,97,45,34,31,2
+2026-W07,H008,J J Hospital,Mumbai,Mumbai City,Dengue,109,60,43,41,0
+2026-W27,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,116,66,42,38,0
+2026-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,116,50,34,30,0
+2026-W22,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,116,74,49,46,0
+2025-W23,H008,J J Hospital,Mumbai,Mumbai City,Dengue,49,28,19,14,1
+2025-W49,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,130,63,44,44,0
+2025-W05,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,66,46,23,19,0
+2025-W13,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,56,35,17,14,0
+2025-W22,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,57,33,23,21,0
+2025-W34,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,97,44,22,19,0
+2026-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,131,75,43,42,1
+2025-W13,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,25,13,8,7,0
+2026-W19,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,37,20,12,12,0
+2025-W03,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,103,75,52,51,1
+2026-W28,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,65,39,22,18,0
+2025-W11,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,77,40,17,14,0
+2026-W05,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,73,33,18,14,0
+2026-W31,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,27,13,7,6,0
+2026-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,73,37,18,18,0
+2026-W06,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,125,75,49,46,0
+2025-W09,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,116,61,37,35,1
+2026-W10,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,66,37,20,16,0
+2026-W24,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,34,18,15,14,1
+2025-W38,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,91,54,26,23,0
+2025-W22,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,98,63,44,40,0
+2026-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,57,32,12,10,0
+2025-W29,H008,J J Hospital,Mumbai,Mumbai City,Dengue,95,72,38,36,0
+2025-W12,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,67,50,24,20,0
+2025-W35,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,140,99,47,46,0
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,79,57,39,38,1
+2026-W09,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,53,39,21,19,0
+2026-W03,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,52,32,21,20,0
+2026-W02,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,106,47,23,20,2
+2026-W31,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,89,53,36,31,1
+2025-W20,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,74,53,38,33,3
+2025-W13,H008,J J Hospital,Mumbai,Mumbai City,Dengue,101,62,31,29,0
+2025-W20,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,32,14,9,7,0
+2026-W28,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,69,49,36,34,0
+2025-W37,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,130,87,66,63,0
+2026-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,36,24,10,7,0
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,56,22,14,11,0
+2025-W39,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,52,26,14,13,0
+2025-W11,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,116,71,47,44,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,89,52,23,19,0
+2025-W48,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,42,28,16,15,1
+2025-W40,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,44,13,11,8,0
+2025-W48,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,42,17,13,12,1
+2025-W06,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,107,73,42,35,3
+2026-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,62,44,26,21,1
+2026-W20,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,96,49,37,35,0
+2026-W10,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,76,47,32,28,0
+2025-W49,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,44,22,12,11,0
+2025-W46,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,96,46,27,25,1
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,41,26,18,14,0
+2026-W29,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,64,30,24,24,0
+2025-W52,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,33,20,9,9,0
+2026-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,51,26,14,14,0
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,117,79,52,52,0
+2025-W11,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,112,46,34,32,0
+2025-W28,H008,J J Hospital,Mumbai,Mumbai City,Dengue,90,56,35,31,0
+2026-W06,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,56,31,18,16,0
+2025-W42,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,106,80,59,57,0
+2025-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,80,49,21,20,0
+2026-W12,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,128,75,45,40,2
+2025-W48,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,79,38,27,23,1
+2026-W10,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,121,54,27,26,1
+2025-W05,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,94,70,44,40,2
+2025-W10,H008,J J Hospital,Mumbai,Mumbai City,Dengue,113,82,56,52,0
+2026-W07,H008,J J Hospital,Mumbai,Mumbai City,Dengue,133,81,55,52,1
+2026-W25,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,96,48,27,24,0
+2026-W03,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,46,19,13,13,0
+2025-W38,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,123,67,36,36,0
+2025-W35,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,134,63,41,39,0
+2026-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,110,51,35,33,0
+2025-W18,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,28,16,9,7,0
+2026-W29,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,59,27,21,21,0
+2025-W50,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,89,50,33,30,0
+2026-W07,H008,J J Hospital,Mumbai,Mumbai City,Dengue,104,72,35,32,1
+2025-W45,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,90,67,40,35,1
+2025-W39,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,84,47,22,19,0
+2025-W23,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,30,15,11,9,0
+2025-W11,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,67,50,34,32,0
+2026-W13,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,108,56,42,42,0
+2026-W21,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,47,19,13,11,1
+2025-W25,H008,J J Hospital,Mumbai,Mumbai City,Dengue,98,70,32,29,0
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,123,57,29,28,0
+2026-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,40,23,14,13,0
+2025-W02,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,114,55,41,38,0
+2026-W11,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,105,50,26,25,0
+2025-W52,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,61,44,27,23,0
+2025-W29,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,44,27,11,7,0
+2025-W34,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,37,15,6,3,0
+2025-W20,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,33,20,13,8,1
+2025-W09,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,130,77,45,41,3
+2025-W10,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,26,16,13,13,0
+2025-W04,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,95,37,24,20,1
+2025-W26,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,99,75,42,40,1
+2025-W16,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,26,12,7,7,0
+2025-W42,H008,J J Hospital,Mumbai,Mumbai City,Dengue,71,30,20,19,0
+2026-W14,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,36,18,9,6,0
+2026-W13,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,75,43,27,24,0
+2025-W28,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,108,63,30,29,0
+2026-W18,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,60,47,36,32,0
+2025-W20,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,42,27,12,10,0
+2026-W26,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,94,60,28,25,1
+2025-W31,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,123,67,50,49,1
+2026-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,69,50,28,26,0
+2025-W16,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,123,84,49,46,0
+2025-W08,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,53,37,23,20,0
+2025-W39,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,28,17,13,9,0
+2025-W43,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,107,54,33,33,0
+2026-W04,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,107,74,35,33,0
+2025-W43,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,43,26,15,12,1
+2025-W47,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,31,17,11,7,0
+2025-W46,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,77,37,26,25,0
+2025-W45,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,47,20,15,13,0
+2026-W15,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,104,46,21,18,0
+2025-W38,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,88,61,46,42,0
+2025-W52,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,57,23,15,15,0
+2025-W50,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,97,41,21,21,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,53,23,13,12,0
+2025-W04,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,54,28,19,15,0
+2026-W06,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,114,85,38,34,0
+2025-W42,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,57,27,17,13,0
+2026-W10,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,39,23,13,9,1
+2025-W11,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,92,43,18,16,1
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,109,60,39,39,0
+2025-W45,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,46,22,14,10,0
+2026-W31,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,34,15,8,7,0
+2025-W47,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,28,11,6,2,0
+2026-W19,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,39,21,14,14,0
+2025-W50,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,36,28,19,15,0
+2025-W18,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,86,44,20,18,0
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,70,53,26,23,0
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,135,62,34,34,0
+2026-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,43,33,23,21,0
+2025-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,80,57,32,29,1
+2025-W49,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,61,39,22,19,0
+2026-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,69,34,18,16,0
+2026-W27,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,121,75,37,35,0
+2025-W07,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,74,29,21,17,0
+2025-W20,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,125,90,45,43,0
+2025-W38,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,30,14,7,6,0
+2025-W35,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,86,54,24,20,0
+2025-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,107,64,34,33,0
+2025-W45,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,30,19,12,9,0
+2025-W15,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,28,20,16,13,0
+2025-W05,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,44,30,14,14,0
+2026-W15,H008,J J Hospital,Mumbai,Mumbai City,Dengue,136,66,46,43,0
+2025-W40,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,88,55,38,36,1
+2026-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,105,49,32,30,0
+2026-W23,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,108,70,35,35,0
+2025-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,113,57,38,38,0
+2025-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,135,66,44,41,2
+2025-W36,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,49,34,22,21,0
+2026-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,62,23,15,12,1
+2026-W07,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,95,44,30,25,1
+2025-W07,H008,J J Hospital,Mumbai,Mumbai City,Dengue,51,37,19,18,1
+2026-W11,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,124,74,48,43,3
+2025-W14,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,87,55,34,32,0
+2025-W36,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,32,23,12,9,0
+2025-W13,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,25,11,3,1,0
+2025-W38,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,38,28,18,14,0
+2025-W22,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,59,43,22,19,0
+2025-W39,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,122,82,43,39,0
+2026-W21,H008,J J Hospital,Mumbai,Mumbai City,Dengue,93,66,38,33,1
+2025-W18,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,95,67,40,40,0
+2026-W03,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,124,89,60,59,0
+2026-W25,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,137,76,57,56,0
+2026-W06,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,92,69,47,47,0
+2025-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,45,26,20,17,0
+2025-W27,H008,J J Hospital,Mumbai,Mumbai City,Dengue,62,44,26,22,0
+2026-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,108,74,54,52,1
+2025-W38,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,38,22,14,14,0
+2026-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,61,31,15,14,0
+2026-W22,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,88,62,32,30,0
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,74,41,28,24,0
+2026-W18,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,107,56,30,27,2
+2026-W27,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,60,29,14,10,0
+2025-W35,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,103,62,41,38,2
+2025-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,85,41,22,18,1
+2026-W22,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,139,69,41,39,0
+2026-W12,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,134,71,42,39,0
+2026-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,114,58,29,29,0
+2026-W05,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,26,15,7,6,0
+2025-W21,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,42,33,20,19,0
+2026-W21,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,38,26,17,16,1
+2025-W19,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,114,79,57,56,0
+2025-W42,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,43,27,16,13,1
+2025-W52,H008,J J Hospital,Mumbai,Mumbai City,Dengue,124,93,65,64,1
+2025-W10,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,104,54,38,35,1
+2026-W26,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,95,54,26,25,0
+2025-W12,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,114,65,39,36,0
+2026-W14,H008,J J Hospital,Mumbai,Mumbai City,Dengue,130,98,67,65,0
+2026-W03,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,36,23,14,10,0
+2025-W22,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,42,22,14,10,1
+2025-W48,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,31,21,9,7,0
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,50,22,13,12,0
+2025-W34,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,65,45,31,30,0
+2025-W04,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,106,70,44,44,0
+2025-W02,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,32,17,11,10,0
+2025-W21,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,132,65,44,41,0
+2026-W10,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,30,18,11,7,0
+2025-W39,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,112,65,39,38,0
+2025-W52,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,66,26,12,8,0
+2025-W33,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,109,53,32,31,0
+2026-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,54,29,21,16,1
+2026-W16,H008,J J Hospital,Mumbai,Mumbai City,Dengue,66,39,22,21,0
+2025-W08,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,42,32,20,17,1
+2026-W24,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,26,10,7,6,0
+2026-W24,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,40,18,10,7,0
+2026-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,134,70,40,40,0
+2025-W11,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,132,81,47,42,1
+2025-W16,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,118,82,35,31,0
+2025-W09,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,36,22,13,12,0
+2026-W26,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,99,70,44,41,2
+2025-W15,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,62,29,14,10,1
+2026-W24,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,122,85,43,42,0
+2026-W26,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,28,15,7,6,0
+2025-W01,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,63,40,28,25,0
+2026-W07,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,97,59,29,27,0
+2026-W03,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,112,64,39,34,2
+2026-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,110,69,31,29,1
+2026-W01,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,108,45,25,20,1
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,86,49,33,33,0
+2026-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,34,19,10,6,0
+2025-W49,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,33,15,9,5,0
+2026-W10,H008,J J Hospital,Mumbai,Mumbai City,Dengue,117,81,56,51,2
+2026-W02,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,49,37,18,18,0
+2025-W42,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,45,28,15,12,0
+2026-W04,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,79,48,26,23,1
+2025-W07,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,87,53,34,33,0
+2026-W19,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,105,73,39,38,0
+2025-W30,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,112,77,46,43,0
+2025-W49,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,133,77,48,46,1
+2025-W49,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,117,58,37,35,0
+2026-W21,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,134,62,41,40,1
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,46,22,10,10,0
+2025-W05,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,132,59,34,34,0
+2025-W34,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,94,57,38,36,0
+2026-W22,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,75,31,18,18,0
+2025-W06,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,107,56,32,28,2
+2025-W03,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,92,44,23,19,1
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,60,31,14,12,0
+2025-W22,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,135,61,46,40,2
+2026-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,77,41,26,24,0
+2025-W05,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,114,69,46,44,0
+2026-W14,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,94,40,21,21,0
+2025-W23,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,115,72,46,42,0
+2025-W52,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,57,31,20,19,0
+2025-W48,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,68,41,23,18,1
+2025-W24,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,85,35,18,16,1
+2025-W15,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,120,78,41,38,0
+2026-W12,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,53,40,30,28,0
+2026-W13,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,87,38,19,16,0
+2026-W17,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,33,20,13,13,0
+2025-W49,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,27,18,10,6,0
+2025-W16,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,61,27,20,18,0
+2025-W46,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,113,81,39,34,1
+2025-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,32,18,10,6,0
+2026-W28,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,60,30,14,10,0
+2026-W21,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,115,59,42,39,0
+2025-W27,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,82,38,29,25,0
+2025-W06,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,82,52,38,35,0
+2026-W13,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,105,59,39,35,0
+2026-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,89,35,23,22,1
+2025-W11,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,89,58,30,30,0
+2025-W50,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,111,73,52,50,1
+2026-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,56,43,28,25,0
+2026-W03,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,113,64,37,32,1
+2025-W36,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,92,66,44,40,1
+2025-W47,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,63,27,14,14,0
+2025-W02,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,140,60,31,30,0
+2025-W41,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,107,74,46,42,0
+2025-W32,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,98,71,54,53,0
+2025-W15,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,30,19,12,10,0
+2026-W10,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,130,58,43,43,0
+2025-W37,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,32,18,14,12,0
+2026-W24,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,53,35,19,18,1
+2025-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,127,94,46,43,0
+2026-W30,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,101,74,49,45,0
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,79,40,28,28,0
+2026-W24,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,137,90,44,41,0
+2026-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,83,44,27,23,2
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,43,22,11,9,0
+2025-W42,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,53,28,21,20,0
+2025-W05,H008,J J Hospital,Mumbai,Mumbai City,Dengue,130,80,44,43,1
+2025-W30,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,50,26,16,14,1
+2025-W18,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,51,32,17,16,0
+2025-W12,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,123,76,39,37,1
+2026-W03,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,33,17,11,10,0
+2026-W07,H008,J J Hospital,Mumbai,Mumbai City,Dengue,94,52,31,28,1
+2026-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,93,69,30,27,0
+2026-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,70,48,25,25,0
+2025-W02,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,48,21,11,11,0
+2026-W01,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,91,57,29,27,0
+2025-W44,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,124,56,33,32,0
+2025-W46,H008,J J Hospital,Mumbai,Mumbai City,Dengue,110,82,44,40,0
+2026-W08,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,55,33,13,12,0
+2025-W52,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,69,51,34,33,0
+2025-W41,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,91,57,36,32,1
+2025-W22,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,127,63,48,48,0
+2025-W50,H008,J J Hospital,Mumbai,Mumbai City,Dengue,108,64,44,41,0
+2025-W50,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,101,75,37,36,0
+2026-W30,H008,J J Hospital,Mumbai,Mumbai City,Dengue,73,38,20,16,0
+2025-W14,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,103,61,37,32,1
+2025-W23,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,86,59,34,32,0
+2025-W34,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,108,65,32,30,0
+2025-W16,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,64,30,15,13,0
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,90,36,23,19,0
+2025-W45,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,122,76,50,47,1
+2025-W17,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,38,23,14,11,0
+2026-W12,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,96,47,23,22,1
+2025-W19,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,36,20,15,12,0
+2025-W04,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,110,82,49,45,0
+2025-W18,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,79,34,25,23,0
+2025-W39,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,102,57,39,34,1
+2025-W50,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,47,25,12,11,0
+2026-W20,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,139,67,47,44,0
+2025-W02,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,39,23,17,15,0
+2025-W06,H008,J J Hospital,Mumbai,Mumbai City,Dengue,51,25,19,18,1
+2025-W44,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,100,48,27,24,1
+2025-W42,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,52,32,20,16,1
+2025-W05,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,121,82,45,42,0
+2026-W10,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,127,54,41,38,0
+2026-W15,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,132,63,40,34,2
+2025-W34,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,130,80,40,37,0
+2025-W19,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,63,31,16,15,1
+2026-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,54,31,20,18,0
+2025-W02,H008,J J Hospital,Mumbai,Mumbai City,Dengue,97,64,47,46,1
+2025-W19,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,120,78,49,48,1
+2025-W09,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,111,59,42,41,0
+2025-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,72,43,24,23,0
+2025-W33,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,71,39,23,22,0
+2026-W17,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,34,20,12,12,0
+2026-W15,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,35,20,15,15,0
+2025-W04,H008,J J Hospital,Mumbai,Mumbai City,Dengue,54,35,21,16,1
+2026-W06,H008,J J Hospital,Mumbai,Mumbai City,Dengue,117,89,51,48,2
+2025-W36,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,113,63,35,35,0
+2025-W42,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,36,23,13,9,0
+2026-W02,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,29,15,13,9,0
+2025-W37,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,138,78,51,49,0
+2025-W23,H008,J J Hospital,Mumbai,Mumbai City,Dengue,130,75,47,42,1
+2025-W31,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,68,32,17,15,1
+2025-W43,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,140,58,26,24,1
+2025-W31,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,131,62,39,38,0
+2025-W46,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,46,21,19,16,0
+2026-W19,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,137,61,29,26,0
+2025-W44,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,132,94,63,60,1
+2026-W11,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,111,56,34,33,1
+2026-W02,H008,J J Hospital,Mumbai,Mumbai City,Dengue,100,43,31,30,0
+2025-W48,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,67,38,23,20,0
+2025-W37,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,140,73,36,33,0
+2026-W11,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,92,61,42,36,2
+2025-W15,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,81,35,23,23,0
+2025-W44,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,43,20,10,9,0
+2026-W31,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,94,54,34,29,1
+2026-W21,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,49,29,21,17,0
+2026-W13,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,76,39,24,20,0
+2025-W36,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,30,15,10,7,0
+2025-W21,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,70,45,26,25,1
+2026-W27,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,110,45,29,27,0
+2026-W26,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,48,30,21,18,0
+2025-W40,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,73,38,23,19,1
+2025-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,51,35,17,15,0
+2025-W48,H008,J J Hospital,Mumbai,Mumbai City,Dengue,126,74,50,47,1
+2025-W39,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,95,52,30,26,0
+2025-W10,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,84,55,34,30,0
+2025-W10,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,62,39,21,20,0
+2025-W38,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,118,54,29,25,0
+2026-W16,H008,J J Hospital,Mumbai,Mumbai City,Dengue,36,26,13,9,0
+2026-W25,H008,J J Hospital,Mumbai,Mumbai City,Dengue,48,35,17,16,0
+2025-W10,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,83,53,27,27,0
+2025-W02,H008,J J Hospital,Mumbai,Mumbai City,Dengue,105,62,36,35,1
+2026-W01,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,107,69,47,44,1
+2026-W28,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,93,59,27,23,1
+2026-W22,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,48,24,14,14,0
+2026-W31,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,97,58,45,43,0
+2026-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,129,62,32,31,0
+2026-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,73,43,32,29,0
+2026-W27,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,32,14,9,5,0
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,130,61,35,35,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,57,33,20,20,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,137,63,37,36,1
+2025-W10,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,32,19,8,8,0
+2025-W37,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,25,12,10,8,1
+2026-W14,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,56,25,21,20,0
+2025-W19,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,135,57,37,35,1
+2025-W30,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,97,49,31,30,1
+2025-W51,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,137,63,47,47,0
+2025-W31,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,50,25,12,8,0
+2025-W41,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,101,64,32,31,0
+2026-W13,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,129,57,26,26,0
+2026-W14,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,99,55,36,35,0
+2026-W11,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,43,33,23,21,0
+2026-W10,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,118,63,30,26,1
+2025-W52,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,108,80,46,45,0
+2026-W25,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,63,31,21,20,0
+2025-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,136,60,30,28,1
+2025-W43,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,32,16,10,8,0
+2025-W51,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,57,46,32,29,0
+2025-W46,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,88,39,19,18,1
+2026-W14,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,46,26,16,12,0
+2026-W09,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,39,19,14,13,0
+2026-W13,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,115,69,43,39,0
+2026-W24,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,54,27,13,9,0
+2025-W13,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,52,22,15,11,0
+2026-W03,H008,J J Hospital,Mumbai,Mumbai City,Dengue,133,58,28,25,0
+2026-W23,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,36,25,17,16,0
+2025-W49,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,38,20,12,11,0
+2025-W02,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,38,21,6,2,0
+2026-W03,H008,J J Hospital,Mumbai,Mumbai City,Dengue,39,14,7,4,0
+2026-W13,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,92,57,41,36,1
+2025-W19,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,48,25,12,9,0
+2025-W17,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,119,65,31,27,1
+2026-W26,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,68,50,28,24,0
+2025-W28,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,54,26,12,12,0
+2025-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,87,61,38,38,0
+2026-W10,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,138,100,62,61,0
+2025-W09,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,55,36,18,13,1
+2025-W32,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,76,46,31,28,0
+2025-W38,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,50,29,18,15,0
+2025-W13,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,67,50,23,20,2
+2025-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,41,30,17,16,0
+2025-W49,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,94,56,38,35,0
+2025-W37,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,75,44,27,27,0
+2026-W31,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,54,34,19,14,1
+2025-W06,H008,J J Hospital,Mumbai,Mumbai City,Dengue,62,43,25,20,2
+2026-W21,H008,J J Hospital,Mumbai,Mumbai City,Dengue,130,57,27,27,0
+2025-W03,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,79,39,28,27,0
+2025-W04,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,53,27,17,11,2
+2025-W11,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,99,45,25,22,0
+2026-W12,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,95,39,22,19,3
+2025-W25,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,50,22,17,16,1
+2026-W13,H008,J J Hospital,Mumbai,Mumbai City,Dengue,36,21,16,12,0
+2025-W02,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,97,40,28,26,0
+2025-W50,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,92,49,32,28,0
+2026-W28,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,118,54,27,25,0
+2026-W22,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,85,57,27,21,2
+2026-W22,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,104,45,26,26,0
+2025-W22,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,67,49,23,22,1
+2025-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,105,77,51,47,0
+2025-W17,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,64,39,19,15,1
+2025-W43,H008,J J Hospital,Mumbai,Mumbai City,Dengue,66,32,17,15,0
+2026-W30,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,85,48,25,21,0
+2026-W28,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,43,21,8,6,0
+2026-W07,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,60,33,15,15,0
+2026-W31,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,45,28,15,11,0
+2025-W28,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,77,37,29,28,0
+2025-W35,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,88,41,22,21,0
+2025-W04,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,137,59,41,37,0
+2025-W43,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,119,67,42,34,5
+2026-W13,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,140,67,35,35,0
+2025-W12,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,79,52,30,30,0
+2025-W10,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,112,45,26,22,0
+2026-W17,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,91,63,34,34,0
+2026-W20,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,103,61,43,42,0
+2025-W33,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,96,67,45,44,0
+2025-W03,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,139,91,67,64,2
+2026-W21,H008,J J Hospital,Mumbai,Mumbai City,Dengue,37,19,11,7,0
+2026-W20,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,66,47,31,26,1
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,113,56,42,41,1
+2025-W27,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,69,36,17,13,0
+2026-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,56,27,20,17,0
+2025-W19,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,45,32,21,17,0
+2025-W01,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,100,48,36,31,1
+2025-W03,H008,J J Hospital,Mumbai,Mumbai City,Dengue,49,30,20,15,1
+2025-W16,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,104,75,42,38,2
+2025-W29,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,40,18,7,6,0
+2025-W09,H008,J J Hospital,Mumbai,Mumbai City,Dengue,129,70,31,26,1
+2025-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,127,64,29,28,0
+2026-W09,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,110,68,37,33,0
+2025-W43,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,101,68,34,30,0
+2026-W29,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,54,30,18,14,0
+2025-W43,H008,J J Hospital,Mumbai,Mumbai City,Dengue,106,65,49,47,0
+2026-W19,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,124,74,50,50,0
+2025-W19,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,27,17,10,7,0
+2025-W05,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,125,55,39,37,0
+2026-W01,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,101,53,23,22,0
+2026-W09,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,101,40,19,16,1
+2026-W03,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,75,42,19,15,0
+2026-W07,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,43,28,13,12,0
+2026-W14,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,49,20,12,11,0
+2026-W09,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,42,31,13,13,0
+2025-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,74,35,23,23,0
+2025-W35,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,98,51,31,31,0
+2025-W07,H008,J J Hospital,Mumbai,Mumbai City,Dengue,70,38,27,27,0
+2025-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,115,74,38,38,0
+2026-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,71,32,22,22,0
+2026-W08,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,42,23,10,7,1
+2025-W17,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,122,66,49,48,1
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,72,31,22,18,0
+2026-W10,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,88,47,29,25,0
+2026-W02,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,40,14,11,10,0
+2026-W25,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,128,54,42,42,0
+2025-W08,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,88,41,29,26,0
+2025-W38,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,50,30,15,13,0
+2026-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,136,93,61,59,2
+2025-W52,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,59,34,22,21,1
+2025-W47,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,104,76,32,28,0
+2025-W45,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,131,82,59,59,0
+2026-W15,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,25,9,5,2,0
+2026-W27,H008,J J Hospital,Mumbai,Mumbai City,Dengue,30,16,11,10,0
+2025-W41,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,73,30,17,15,0
+2026-W28,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,90,65,37,32,2
+2026-W03,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,117,76,40,38,0
+2025-W43,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,31,14,10,6,0
+2025-W27,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,32,12,8,8,0
+2025-W21,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,100,62,40,39,0
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,54,27,11,9,0
+2026-W26,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,28,21,8,7,0
+2026-W22,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,47,32,19,14,1
+2026-W19,H008,J J Hospital,Mumbai,Mumbai City,Dengue,94,36,27,24,1
+2025-W10,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,51,36,24,22,0
+2026-W31,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,49,32,23,19,0
+2025-W39,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,47,17,11,11,0
+2026-W23,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,58,37,19,18,0
+2026-W05,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,111,60,44,43,0
+2025-W22,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,101,57,35,31,0
+2025-W52,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,131,88,67,63,4
+2026-W14,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,114,72,53,51,0
+2025-W39,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,97,47,23,23,0
+2025-W25,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,87,34,24,18,2
+2025-W05,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,83,45,25,23,0
+2025-W06,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,86,63,34,31,1
+2025-W51,H008,J J Hospital,Mumbai,Mumbai City,Dengue,76,45,29,28,1
+2026-W02,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,79,57,31,31,0
+2025-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,32,14,7,4,0
+2026-W19,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,41,25,18,17,0
+2026-W28,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,96,62,27,26,0
+2025-W13,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,98,61,28,25,0
+2026-W04,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,104,38,24,21,0
+2025-W42,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,85,59,37,35,0
+2025-W52,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,103,48,24,20,0
+2025-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,123,76,48,46,0
+2025-W28,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,118,45,35,33,2
+2026-W04,H008,J J Hospital,Mumbai,Mumbai City,Dengue,55,33,18,14,1
+2026-W26,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,99,43,33,33,0
+2025-W34,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,69,34,17,14,0
+2026-W22,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,44,29,19,19,0
+2025-W09,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,86,55,30,29,0
+2025-W26,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,37,25,12,12,0
+2026-W20,H008,J J Hospital,Mumbai,Mumbai City,Dengue,33,18,14,10,0
+2025-W50,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,85,48,29,25,1
+2025-W33,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,55,24,12,8,1
+2026-W22,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,105,47,27,27,0
+2026-W28,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,30,21,18,16,0
+2025-W52,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,119,65,39,37,0
+2026-W20,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,139,82,56,53,0
+2025-W51,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,134,84,57,52,1
+2026-W02,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,66,45,33,32,0
+2025-W38,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,83,44,20,20,0
+2026-W17,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,108,52,24,24,0
+2025-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,77,32,12,10,0
+2025-W45,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,129,77,38,38,0
+2025-W07,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,103,44,35,33,0
+2025-W16,H008,J J Hospital,Mumbai,Mumbai City,Dengue,32,23,15,10,1
+2025-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,71,35,15,14,0
+2025-W47,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,53,22,16,11,1
+2026-W26,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,100,43,32,31,0
+2025-W21,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,57,25,11,6,1
+2025-W29,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,41,24,13,12,0
+2026-W17,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,132,67,39,38,0
+2025-W08,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,97,60,42,40,0
+2025-W37,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,81,36,25,21,1
+2025-W30,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,112,71,45,42,0
+2025-W21,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,39,20,13,8,1
+2026-W11,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,97,61,39,35,2
+2026-W28,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,65,33,22,21,0
+2025-W09,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,108,50,23,22,0
+2026-W17,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,39,26,17,17,0
+2026-W13,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,27,14,10,8,0
+2026-W04,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,98,71,53,50,0
+2025-W27,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,53,21,13,9,0
+2026-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,50,27,16,14,0
+2026-W31,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,34,19,12,12,0
+2025-W37,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,72,29,16,15,0
+2025-W25,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,28,16,11,9,0
+2025-W08,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,102,59,32,29,2
+2026-W03,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,90,37,21,18,0
+2026-W02,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,74,44,22,22,0
+2025-W28,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,98,38,27,27,0
+2026-W05,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,121,63,38,37,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,123,88,60,59,1
+2025-W21,H008,J J Hospital,Mumbai,Mumbai City,Dengue,26,14,9,8,0
+2026-W22,H008,J J Hospital,Mumbai,Mumbai City,Dengue,96,54,31,27,0
+2025-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,70,39,22,20,0
+2025-W47,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,107,64,31,26,2
+2026-W11,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,49,26,18,16,0
+2025-W21,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,25,11,5,2,0
+2025-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,77,39,26,22,1
+2026-W01,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,133,73,35,34,0
+2025-W16,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,41,21,13,12,0
+2026-W06,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,117,74,36,32,1
+2025-W14,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,29,18,10,7,0
+2025-W33,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,68,28,18,17,0
+2026-W01,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,75,41,33,29,0
+2025-W30,H008,J J Hospital,Mumbai,Mumbai City,Dengue,73,39,15,11,0
+2025-W42,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,42,30,18,15,0
+2025-W37,H008,J J Hospital,Mumbai,Mumbai City,Dengue,43,26,12,8,1
+2026-W11,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,96,55,42,38,0
+2026-W23,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,83,38,27,22,2
+2025-W06,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,132,70,39,35,1
+2025-W09,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,87,43,32,29,1
+2025-W50,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,139,82,41,40,0
+2026-W29,H008,J J Hospital,Mumbai,Mumbai City,Dengue,113,87,43,41,2
+2025-W38,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,67,38,19,16,0
+2025-W06,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,87,42,19,16,0
+2026-W08,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,81,56,40,35,2
+2026-W28,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,86,59,32,28,0
+2025-W15,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,119,75,51,48,1
+2025-W49,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,92,55,32,28,0
+2025-W08,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,52,27,17,15,0
+2025-W17,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,59,28,15,11,0
+2025-W40,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,37,24,15,15,0
+2026-W21,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,83,41,29,29,0
+2025-W23,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,34,17,11,8,0
+2025-W38,H008,J J Hospital,Mumbai,Mumbai City,Dengue,86,61,39,35,1
+2025-W50,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,104,64,50,49,0
+2025-W48,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,68,49,26,22,2
+2026-W02,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,102,75,53,51,0
+2025-W15,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,77,54,29,26,0
+2026-W11,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,58,27,18,14,1
+2026-W27,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,121,56,28,24,0
+2026-W25,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,29,20,9,5,0
+2026-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,81,35,23,22,0
+2026-W18,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,104,53,27,21,2
+2025-W47,H007,Wockhardt Hospital,Mumbai,Mumbai Central,Dengue,91,40,26,25,0
+2025-W39,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,69,51,33,31,2
+2026-W16,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,29,16,11,7,0
+2026-W08,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,98,46,32,32,0
+2025-W02,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,90,62,41,37,0
+2025-W47,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,29,16,5,5,0
+2025-W42,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,105,60,31,29,0
+2025-W20,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,27,17,8,8,0
+2025-W26,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,105,67,35,30,2
+2026-W11,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,76,50,35,35,0
+2025-W15,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,95,42,26,24,0
+2026-W24,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,78,55,30,25,1
+2026-W16,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,57,28,19,17,0
+2025-W25,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,130,55,27,24,0
+2025-W13,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,110,71,54,50,0
+2026-W08,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,47,25,13,13,0
+2025-W15,H008,J J Hospital,Mumbai,Mumbai City,Dengue,83,55,26,25,0
+2025-W26,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,96,54,38,38,0
+2026-W18,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,104,57,27,23,1
+2025-W42,H008,J J Hospital,Mumbai,Mumbai City,Dengue,124,84,53,48,1
+2026-W15,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,72,29,12,11,0
+2025-W17,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,31,15,8,4,0
+2026-W11,H008,J J Hospital,Mumbai,Mumbai City,Dengue,105,74,46,41,3
+2026-W29,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,104,68,45,42,1
+2025-W05,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,117,77,46,43,2
+2025-W01,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,81,53,27,24,0
+2025-W08,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,73,34,21,20,0
+2025-W14,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,77,55,29,28,0
+2026-W30,H003,Tata Memorial Hospital,Mumbai,Mumbai Suburban,Dengue,133,63,40,36,2
+2026-W19,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,109,78,37,35,0
+2025-W03,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,115,79,50,47,0
+2025-W49,H001,KEM Hospital,Mumbai,Mumbai City,Dengue,130,66,46,42,0
+2026-W19,H008,J J Hospital,Mumbai,Mumbai City,Dengue,122,75,51,49,1
+2025-W34,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,29,21,10,6,0
+2025-W48,H004,Cooper Hospital,Mumbai,Mumbai Suburban,Dengue,78,49,27,25,1
+2026-W01,H002,Nair Hospital,Mumbai,Mumbai City,Dengue,38,24,11,8,0
+2025-W25,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,55,36,25,22,0
+2025-W04,H010,SevenHills Hospital,Mumbai,Mumbai Suburban,Dengue,137,96,57,52,2
+2026-W28,H006,Bhaktivedanta Hospital,Thane,Thane,Dengue,29,21,11,10,0
+2026-W25,H009,Mira Road Hospital,Mira Bhayandar,Thane,Dengue,72,52,21,19,0
+2025-W49,H005,Sion Hospital,Mumbai,Mumbai City,Dengue,63,30,18,15,0
